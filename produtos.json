@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "nome": "Camiseta Básica Algodão Egípcio",
+    "categoria": "Camisetas",
+    "preco": 89.90,
+    "tamanhos_disponiveis": ["P", "M", "G", "GG"],
+    "cores": ["Preto", "Branco", "Azul Marinho"],
+    "estoque_total": 45,
+    "descricao": "Camiseta 100% algodão egípcio penteado, toque macio, corte regular e alta durabilidade. Não encolhe na lavagem."
+  },
+  {
+    "id": 2,
+    "nome": "Calça Jeans Slim Fit Comfort",
+    "categoria": "Calças",
+    "preco": 199.90,
+    "tamanhos_disponiveis": ["38", "40", "42", "44"],
+    "cores": ["Azul Escuro", "Preto"],
+    "estoque_total": 18,
+    "descricao": "Calça jeans modelo slim com 2% de elastano para flexibilidade. Fechamento em zíper e botão de metal reforçado."
+  },
+  {
+    "id": 3,
+    "nome": "Jaqueta Corta-Vento Esportiva",
+    "categoria": "Casacos",
+    "preco": 249.90,
+    "tamanhos_disponiveis": ["M", "G"],
+    "cores": ["Preto", "Cinza Chumbo"],
+    "estoque_total": 0,
+    "descricao": "Jaqueta impermeável com capuz ajustável e forro térmico respirável. Ideal para dias frios e corridas."
+  },
+  {
+    "id": 4,
+    "nome": "Tênis Casual Urban Leather",
+    "categoria": "Calçados",
+    "preco": 329.90,
+    "tamanhos_disponiveis": ["39", "40", "41", "42", "43"],
+    "cores": ["Branco", "Marrom"],
+    "estoque_total": 12,
+    "descricao": "Tênis casual confeccionado em couro sintético de alta qualidade, palmilha anti-impacto e solado de borracha vulcanizada."
+  },
+  {
+    "id": 5,
+    "nome": "Bermuda Chino Sarja",
+    "categoria": "Bermudas",
+    "preco": 119.90,
+    "tamanhos_disponiveis": ["40", "42", "44"],
+    "cores": ["Cáqui", "Bege", "Verde Militar"],
+    "estoque_total": 7,
+    "descricao": "Bermuda de sarja 100% algodão, bolsos estilo faca nas laterais e bolsos embutidos traseiros. Conforto casual e elegante."
+  }
+]
