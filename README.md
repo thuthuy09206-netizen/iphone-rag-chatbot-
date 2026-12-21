@@ -1,94 +1,47 @@
-# 🛍️ Chatbot de E-Commerce com RAG, Gemini & Streamlit
+# 🍎 Trợ Lý AI Tư Vấn iPhone (Hybrid RAG + Google Gemini & Streamlit)
 
-Assistente conversacional inteligente para lojas virtuais focado no atendimento ao cliente. O chatbot responde dúvidas sobre catálogo de produtos, faixas de preço, tamanhos, variações de cores e disponibilidade de estoque em tempo real.
+Trợ lý hội thoại thông minh tư vấn chọn mua **iPhone chính hãng tại Việt Nam**, thực hiện bởi **Nhóm 11 – Lớp 75DCTT23**. Hệ thống áp dụng kiến trúc **Hybrid RAG (Retrieval-Augmented Generation)** giúp tư vấn đúng ngân sách, sát nhu cầu sử dụng, hạn chế bịa đặt giá/thông số và tự động gợi ý phụ kiện tương thích mua kèm (tùy chọn).
 
-O projeto utiliza a arquitetura **RAG (Retrieval-Augmented Generation)** com busca por similaridade de cosseno sobre vetores semânticos, evitando alucinações e garantindo que o assistente responda estritamente com base nos dados reais do estoque.
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-- **Linguagem:** Python 3.10+
-- **LLM de Geração:** Google Gemini (`gemini-3.6-flash`) com resposta em Streaming contínuo
-- **Embeddings Vetoriais:** Google Embeddings (`gemini-embedding-001`)
-- **Pipeline RAG:** Cálculo de Similaridade por Cosseno via **NumPy**
-- **Interface Gráfica:** **Streamlit** (UI interativa de chat)
-- **Gerenciamento de Segredos:** `python-dotenv`
+> **Link Demo trực tuyến:** *(Dán đường link `https://....streamlit.app` của nhóm vào đây sau khi deploy)*
 
 ---
 
-## 🏗️ Arquitetura do RAG
+## ✨ Tính năng chính
 
-1. **Ingestão e Indexação:** O catálogo em `produtos.json` é estruturado em blocos textuais informativos e vetorizado uma única vez na inicialização via `@st.cache_resource`.
-2. **Busca Semântica:** A pergunta do cliente é transformada em um vetor de embedding e comparada contra os produtos indexados via cálculo matricial de similaridade por cosseno.
-3. **Injeção de Contexto:** Os produtos com maior pontuação (`top_k`) são injetados diretamente na `system_instruction` do modelo de linguagem.
-4. **Geração com Streaming:** O `gemini-3.6-flash` gera a resposta de vendas com baixa temperatura (`0.2`) e exibe o texto palavra por palavra em tempo real (`st.write_stream`).
-
----
-
-## 📋 Pré-requisitos
-
-1. **Python 3.10 ou superior** instalado.
-2. **Chave de API do Google AI Studio** (obtenha gratuitamente em [aistudio.google.com](https://aistudio.google.com)).
-3. **Git** instalado na máquina.
+- **Kho dữ liệu 30 phiên bản iPhone (`produtos.json`):** Đầy đủ từ **iPhone SE 3 (2022)** đến **iPhone 16 Pro Max**, kèm giá bán VNĐ, cấu hình chi tiết, màu sắc, tồn kho và danh mục phụ kiện tương thích (`phu_kien_goi_y`).
+- **Truy xuất Hybrid Search v2:** Kết hợp tìm kiếm ngữ nghĩa Vector (`gemini-embedding-001` + Cosine Similarity trên NumPy) với bộ lọc ràng buộc khoảng giá tự động bằng Regex và cộng điểm khớp tên máy, dung lượng (`64GB`–`512GB`), thông số đặc trưng (`120Hz`, `zoom quang 5x`, `4K 120fps`, `USB-C`...).
+- **Giao diện Streamlit trực quan (`app.py`):**
+  - Thanh **Bộ Lọc Tư Vấn (Sidebar)** kéo chọn ngân sách (`9 – 40 triệu VNĐ`) và lọc theo 4 nhóm nhu cầu.
+  - 4 nút câu hỏi gợi ý mẫu giúp kiểm thử nhanh chỉ với 1 lần nhấn.
+  - Khung mở rộng xem trực tiếp **Top-4 mẫu máy Hybrid RAG vừa truy xuất** dưới mỗi câu trả lời.
+  - Gợi ý bán chéo phụ kiện tương thích đúng chuẩn từng đời máy (Lightning cho đời 12–14/SE 3; USB-C và ốp Camera Control cho đời 15–16).
+- **Ổn định khi Demo:** Tự động thử lại và chuyển phương án dự phòng khi API Google Gemini gặp lỗi quá tải tạm thời (`503` / `429`).
 
 ---
 
-## 🚀 Como Executar o Projeto
+## 📊 Kết quả đánh giá định lượng (60 kịch bản QA)
 
-Escolha as instruções de acordo com o seu sistema operacional:
+Hệ thống được kiểm thử tự động trên bộ **60 câu hỏi QA (`qa_dataset.json`)**, chia đều 15 câu cho mỗi nhóm nhu cầu (*Chụp ảnh & Quay phim, Chơi game hiệu năng cao, Thời lượng pin bền bỉ, Phân khúc tiết kiệm / phổ thông*):
 
-### 🪟 Windows (PowerShell)
+| Chỉ số đánh giá | Bản gốc Baseline (`evaluate.py`) | Hybrid Search v2 (`evaluate_v2.py`) | Thay đổi | Mục tiêu |
+| :--- | :---: | :---: | :---: | :---: |
+| **Precision@3** | 81.11% | **94.17%** | **+13.06%** | ≥ 85% (Vượt chuẩn) |
+| **Faithfulness** | 93.33% | **93.33%** | +0.00% | ≥ 95% (56/60 câu) |
+| **Latency trung bình** | 1.02 giây | **1.08 giây** | +0.06 giây | ≤ 2.0 giây (Vượt chuẩn) |
+| **Success Rate** | 93.33% | **93.33%** | +0.00% | Theo dõi thêm |
 
-1. Clone o repositório e acesse a pasta:
-```powershell
-git clone [https://github.com/Edu24aa/ecommerce-rag-chatbot.git](https://github.com/Edu24aa/ecommerce-rag-chatbot.git)
-cd ecommerce-rag-chatbot
-## 🚀 Como Executar
+---
 
-Crie e ative o ambiente virtual: python -m venv .venv
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.\.venv\Scripts\Activate.ps1
+## 🗂️ Cấu trúc thư mục
 
-Instale as dependências:  pip install -r requirements.txt
-
-Configure sua chave de API e execute:  $env:GEMINI_API_KEY="SUA_CHAVE_AQUI"
-streamlit run app.py
-
-Linux (Ubuntu/Debian/Fedora)
-Clone o repositório e acesse a pasta: git clone [https://github.com/Edu24aa/ecommerce-rag-chatbot.git](https://github.com/Edu24aa/ecommerce-rag-chatbot.git)
-cd ecommerce-rag-chatbot
-Certifique-se de ter o suporte a venv instalado e inicialize o ambiente: # Caso necessário: sudo apt install python3-venv python3-pip
-python3 -m venv .venv
-source .venv/bin/activate
-
-Instale as dependências: pip install -r requirements.txt
-Configure a variável de ambiente e execute: export GEMINI_API_KEY="SUA_CHAVE_AQUI"
-streamlit run app.py
-
-🍎 macOS
-Clone o repositório e acesse a pasta: git clone [https://github.com/Edu24aa/ecommerce-rag-chatbot.git](https://github.com/Edu24aa/ecommerce-rag-chatbot.git)
-cd ecommerce-rag-chatbot
-Crie e ative o ambiente virtual: python3 -m venv .venv
-source .venv/bin/activate
-Instale as dependências: pip install -r requirements.txt
-Configure a variável de ambiente e inicie a aplicação: export GEMINI_API_KEY="SUA_CHAVE_AQUI"
-streamlit run app.py
-
-Estrutura do Diretório
-ecommerce-rag-chatbot/
-├── app.py              # Interface Streamlit, RAG e integração com Gemini
-├── produtos.json       # Base de conhecimento (catálogo da loja e estoque)
-├── requirements.txt    # Lista de dependências do Python
-├── .gitignore          # Proteção de arquivos sensíveis (.env e ambientes virtuais)
-├── README.md           # Documentação técnica do projeto
-└── readme.txt          # Guia de inicialização em texto puro
-
-🧪 Exemplos de Perguntas para Testar
-"Vocês têm jaqueta corta-vento tamanho G?"
-
-"Quais calçados têm disponíveis e quais são os tamanhos?"
-
-"Tem alguma calça jeans? Quanto custa?"
-
-"O que vocês têm em estoque abaixo de R$ 150?"
+```text
+├── app.py                        # Ứng dụng chính Streamlit (Hybrid RAG + Sidebar UI)
+├── produtos.json                 # Kho dữ liệu 30 phiên bản iPhone & phụ kiện gợi ý
+├── qa_dataset.json               # Bộ 60 câu hỏi kiểm thử QA theo 4 nhóm nhu cầu
+├── evaluate.py                   # Script đánh giá bản gốc (Baseline - Vector thuần)
+├── evaluate_v2.py                # Script đánh giá bản cải tiến (Hybrid Search v2)
+├── evaluation_results.json       # Kết quả chạy kiểm thử Baseline
+├── evaluation_results_v2.json    # Kết quả chạy kiểm thử Hybrid Search v2
+├── requirements.txt              # Danh sách thư viện Python cần cài đặt
+├── .env.example                  # Mẫu cấu hình biến môi trường
+└── README.md                     # Tài liệu giới thiệu dự án
