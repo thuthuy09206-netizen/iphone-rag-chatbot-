@@ -45,3 +45,50 @@ Hệ thống được kiểm thử tự động trên bộ **60 câu hỏi QA (`
 ├── requirements.txt              # Danh sách thư viện Python cần cài đặt
 ├── .env.example                  # Mẫu cấu hình biến môi trường
 └── README.md                     # Tài liệu giới thiệu dự án
+```
+
+---
+
+## ⚙️ Cài đặt và chạy trên máy cục bộ
+
+```powershell
+# 1. Tạo và kích hoạt môi trường ảo
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+
+# 2. Cài đặt thư viện
+pip install -r requirements.txt
+
+# 3. Tạo tệp .env từ .env.example và điền API Key của bạn
+# GEMINI_API_KEY="AIzaSy..."
+
+# 4. Khởi chạy giao diện web
+streamlit run app.py
+```
+
+Để chạy lại kịch bản chấm điểm tự động:
+
+```powershell
+python evaluate.py      # Đánh giá Baseline
+python evaluate_v2.py   # Đánh giá Hybrid Search v2 và đối chiếu Trước vs Sau
+```
+
+---
+
+## ☁️ Triển khai lên Streamlit Community Cloud
+
+1. Đăng nhập [share.streamlit.io](https://share.streamlit.io) bằng GitHub và chọn repo `thuthuy09206-netizen/iphone-rag-chatbot-`.
+2. Chọn nhánh `main` và tệp chính `app.py`.
+3. Vào **Advanced settings... → Secrets** và dán:
+
+   ```toml
+   GEMINI_API_KEY = "AIzaSy..."
+   ```
+
+4. Bấm **Deploy!** để nhận đường link công khai.
+
+---
+
+## 🙏 Nguồn tham khảo
+
+Dự án được kế thừa khung mã nguồn khởi tạo ban đầu từ repository mã nguồn mở [`Edu24aa/ecommerce-rag-chatbot`](https://github.com/Edu24aa/ecommerce-rag-chatbot), sau đó được Nhóm 11 thiết kế lại toàn bộ kho dữ liệu tiếng Việt, thuật toán Hybrid Search v2, bộ kiểm thử 60 câu QA, cơ chế xử lý lỗi API và giao diện Streamlit phục vụ đồ án môn học.
