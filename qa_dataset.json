@@ -1,0 +1,840 @@
+[
+  {
+    "id": "QA-01",
+    "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+    "cau_hoi": "Mình hay đi du lịch và quay vlog, cần iPhone có camera zoom quang 5x, ngân sách dưới 30 triệu thì nên chọn máy nào?",
+    "expected_ids": [
+      "ip15pm-256",
+      "ip16pro-128"
+    ],
+    "tieu_chi_kiem_tra": "Zoom quang 5x, giá <= 30.000.000 VNĐ",
+    "expected_models": [
+      "iPhone 15 Pro Max 256GB",
+      "iPhone 16 Pro 128GB"
+    ]
+  },
+  {
+    "id": "QA-02",
+    "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+    "cau_hoi": "Tư vấn giúp mình iPhone 3 camera Pro có quay ProRes 4K, tầm giá khoảng 21 đến 23 triệu.",
+    "expected_ids": [
+      "ip14pro-128",
+      "ip14pro-256"
+    ],
+    "tieu_chi_kiem_tra": "3 camera Pro, quay ProRes, giá 21–23 triệu",
+    "expected_models": [
+      "iPhone 14 Pro 128GB",
+      "iPhone 14 Pro 256GB"
+    ]
+  },
+  {
+    "id": "QA-03",
+    "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+    "cau_hoi": "Mình làm sáng tạo nội dung TikTok, muốn mua iPhone 15 Pro bản 256GB để xuất video trực tiếp ra ổ cứng ngoài, giá bao nhiêu?",
+    "expected_ids": [
+      "ip15pro-256"
+    ],
+    "tieu_chi_kiem_tra": "Đúng model iPhone 15 Pro 256GB (27.990.000 VNĐ)",
+    "expected_models": [
+      "iPhone 15 Pro 256GB"
+    ]
+  },
+  {
+    "id": "QA-04",
+    "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+    "cau_hoi": "Có mẫu iPhone nào quay được video slow-motion 4K 120fps chuẩn điện ảnh không shop?",
+    "expected_ids": [
+      "ip16pro-128",
+      "ip16pro-256",
+      "ip16pm-256",
+      "ip16pm-512"
+    ],
+    "tieu_chi_kiem_tra": "Dòng iPhone 16 Pro / 16 Pro Max hỗ trợ 4K 120fps",
+    "expected_models": [
+      "iPhone 16 Pro 128GB",
+      "iPhone 16 Pro 256GB",
+      "iPhone 16 Pro Max 256GB",
+      "iPhone 16 Pro Max 512GB"
+    ]
+  },
+  {
+    "id": "QA-05",
+    "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+    "cau_hoi": "Mình thích chụp ảnh chân dung và phong cảnh đẹp, thích máy nhỏ gọn 6.1 inch nhưng phải là bản Pro dưới 25 triệu.",
+    "expected_ids": [
+      "ip14pro-128",
+      "ip14pro-256",
+      "ip15pro-128"
+    ],
+    "tieu_chi_kiem_tra": "Màn 6.1 inch, dòng Pro, giá < 25.000.000 VNĐ",
+    "expected_models": [
+      "iPhone 14 Pro 128GB",
+      "iPhone 14 Pro 256GB",
+      "iPhone 15 Pro 128GB"
+    ]
+  },
+  {
+    "id": "QA-06",
+    "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+    "cau_hoi": "Tài chính dư dả khoảng 34 triệu, muốn lấy chiếc iPhone quay phim chụp ảnh đỉnh nhất hiện nay của shop.",
+    "expected_ids": [
+      "ip16pm-256",
+      "ip15pm-512"
+    ],
+    "tieu_chi_kiem_tra": "Flagship Pro Max chụp quay cao cấp quanh 34 triệu",
+    "expected_models": [
+      "iPhone 16 Pro Max 256GB",
+      "iPhone 15 Pro Max 512GB"
+    ]
+  },
+  {
+    "id": "QA-07",
+    "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+    "cau_hoi": "So sánh giúp mình camera của iPhone 15 Pro 128GB và iPhone 16 Pro 128GB, con nào zoom xa tốt hơn?",
+    "expected_ids": [
+      "ip15pro-128",
+      "ip16pro-128"
+    ],
+    "tieu_chi_kiem_tra": "Đối chiếu đúng 15 Pro (zoom 3x) vs 16 Pro (zoom 5x)",
+    "expected_models": [
+      "iPhone 15 Pro 128GB",
+      "iPhone 16 Pro 128GB"
+    ]
+  },
+  {
+    "id": "QA-08",
+    "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+    "cau_hoi": "Mình hay chụp ảnh sản phẩm trong nhà cần cảm biến LiDAR quét chiều sâu và 3 camera 48MP, giá tầm 23–26 triệu.",
+    "expected_ids": [
+      "ip14pm-128",
+      "ip14pm-256",
+      "ip15pro-128"
+    ],
+    "tieu_chi_kiem_tra": "3 camera Pro 48MP, LiDAR, tầm giá 23–26 triệu",
+    "expected_models": [
+      "iPhone 14 Pro Max 128GB",
+      "iPhone 14 Pro Max 256GB",
+      "iPhone 15 Pro 128GB"
+    ]
+  },
+  {
+    "id": "QA-09",
+    "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+    "cau_hoi": "Cửa hàng có iPhone 16 Pro 256GB màu Titan Sa Mạc không, thông số camera có gì nổi bật?",
+    "expected_ids": [
+      "ip16pro-256"
+    ],
+    "tieu_chi_kiem_tra": "Đúng model iPhone 16 Pro 256GB (30.990.000 VNĐ)",
+    "expected_models": [
+      "iPhone 16 Pro 256GB"
+    ]
+  },
+  {
+    "id": "QA-10",
+    "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+    "cau_hoi": "Mình cần lưu trữ video 4K ProRes cực nhiều nên tìm bản 512GB của dòng Pro Max, shop có những mẫu nào?",
+    "expected_ids": [
+      "ip15pm-512",
+      "ip16pm-512"
+    ],
+    "tieu_chi_kiem_tra": "Bản 512GB dòng Pro Max",
+    "expected_models": [
+      "iPhone 15 Pro Max 512GB",
+      "iPhone 16 Pro Max 512GB"
+    ]
+  },
+  {
+    "id": "QA-11",
+    "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+    "cau_hoi": "Tầm giá 25 triệu quay đầu, muốn mua máy Pro Max có 3 camera để chụp ảnh gia đình sắc nét.",
+    "expected_ids": [
+      "ip14pm-128"
+    ],
+    "tieu_chi_kiem_tra": "Dòng Pro Max giá <= 25.000.000 VNĐ",
+    "expected_models": [
+      "iPhone 14 Pro Max 128GB"
+    ]
+  },
+  {
+    "id": "QA-12",
+    "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+    "cau_hoi": "Mình thích nút điều khiển Camera Control mới trên iPhone 16 series để chụp nhanh, nên chọn bản nào dưới 28 triệu?",
+    "expected_ids": [
+      "ip16-128",
+      "ip16-256",
+      "ip16plus-128",
+      "ip16pro-128"
+    ],
+    "tieu_chi_kiem_tra": "Dòng iPhone 16 series giá < 28.000.000 VNĐ",
+    "expected_models": [
+      "iPhone 16 128GB",
+      "iPhone 16 256GB",
+      "iPhone 16 Plus 128GB",
+      "iPhone 16 Pro 128GB"
+    ]
+  },
+  {
+    "id": "QA-13",
+    "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+    "cau_hoi": "iPhone 14 Pro Max 256GB hiện giá bao nhiêu và quay video có hỗ trợ ProRes 4K không?",
+    "expected_ids": [
+      "ip14pm-256"
+    ],
+    "tieu_chi_kiem_tra": "Đúng model iPhone 14 Pro Max 256GB (25.490.000 VNĐ)",
+    "expected_models": [
+      "iPhone 14 Pro Max 256GB"
+    ]
+  },
+  {
+    "id": "QA-14",
+    "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+    "cau_hoi": "Giữa iPhone 15 Pro Max 256GB và iPhone 16 Pro Max 256GB thì nâng cấp camera khác nhau điểm nào?",
+    "expected_ids": [
+      "ip15pm-256",
+      "ip16pm-256"
+    ],
+    "tieu_chi_kiem_tra": "So sánh đúng thông số 15 Pro Max vs 16 Pro Max",
+    "expected_models": [
+      "iPhone 15 Pro Max 256GB",
+      "iPhone 16 Pro Max 256GB"
+    ]
+  },
+  {
+    "id": "QA-15",
+    "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+    "cau_hoi": "Mình muốn mua máy có camera góc siêu rộng 48MP để chụp kiến trúc và phong cảnh sắc nét.",
+    "expected_ids": [
+      "ip16pro-128",
+      "ip16pro-256",
+      "ip16pm-256",
+      "ip16pm-512"
+    ],
+    "tieu_chi_kiem_tra": "Camera góc siêu rộng 48MP (chỉ có trên 16 Pro / 16 Pro Max)",
+    "expected_models": [
+      "iPhone 16 Pro 128GB",
+      "iPhone 16 Pro 256GB",
+      "iPhone 16 Pro Max 256GB",
+      "iPhone 16 Pro Max 512GB"
+    ]
+  },
+  {
+    "id": "QA-16",
+    "nhom_nhu_cau": "Chơi game hiệu năng cao",
+    "cau_hoi": "Mình hay chơi Genshin Impact và PUBG Mobile, cần iPhone màn hình 120Hz mượt mà, ngân sách khoảng 21–24 triệu.",
+    "expected_ids": [
+      "ip14pro-128",
+      "ip14pro-256",
+      "ip14pm-128"
+    ],
+    "tieu_chi_kiem_tra": "Màn hình 120Hz ProMotion, giá 21–24 triệu",
+    "expected_models": [
+      "iPhone 14 Pro 128GB",
+      "iPhone 14 Pro 256GB",
+      "iPhone 14 Pro Max 128GB"
+    ]
+  },
+  {
+    "id": "QA-17",
+    "nhom_nhu_cau": "Chơi game hiệu năng cao",
+    "cau_hoi": "Tư vấn cho mình mẫu iPhone chạy chip A18 mới nhất để chơi game nặng mà giá mềm nhất có thể.",
+    "expected_ids": [
+      "ip16-128",
+      "ip16-256",
+      "ip16plus-128"
+    ],
+    "tieu_chi_kiem_tra": "Chip Apple A18, giá mềm nhất từ 21.990.000 VNĐ",
+    "expected_models": [
+      "iPhone 16 128GB",
+      "iPhone 16 256GB",
+      "iPhone 16 Plus 128GB"
+    ]
+  },
+  {
+    "id": "QA-18",
+    "nhom_nhu_cau": "Chơi game hiệu năng cao",
+    "cau_hoi": "Mình muốn trải nghiệm game hỗ trợ Ray Tracing trên chip A17 Pro, tài chính tối đa 28 triệu.",
+    "expected_ids": [
+      "ip15pro-128",
+      "ip15pro-256"
+    ],
+    "tieu_chi_kiem_tra": "Chip A17 Pro hỗ trợ Ray Tracing, giá <= 28 triệu",
+    "expected_models": [
+      "iPhone 15 Pro 128GB",
+      "iPhone 15 Pro 256GB"
+    ]
+  },
+  {
+    "id": "QA-19",
+    "nhom_nhu_cau": "Chơi game hiệu năng cao",
+    "cau_hoi": "Tìm iPhone chiến game chuyên nghiệp màn hình lớn 6.9 inch 120Hz, chip A18 Pro mạnh nhất.",
+    "expected_ids": [
+      "ip16pm-256",
+      "ip16pm-512"
+    ],
+    "tieu_chi_kiem_tra": "Màn 6.9 inch 120Hz, chip A18 Pro",
+    "expected_models": [
+      "iPhone 16 Pro Max 256GB",
+      "iPhone 16 Pro Max 512GB"
+    ]
+  },
+  {
+    "id": "QA-20",
+    "nhom_nhu_cau": "Chơi game hiệu năng cao",
+    "cau_hoi": "Ngân sách dưới 25 triệu, mình muốn chọn máy chơi game tốt, phân vân giữa iPhone 16 256GB và iPhone 15 Pro 128GB.",
+    "expected_ids": [
+      "ip16-256",
+      "ip15pro-128"
+    ],
+    "tieu_chi_kiem_tra": "Đối chiếu chip A18 (60Hz) vs chip A17 Pro (120Hz) giá 24.990.000 VNĐ",
+    "expected_models": [
+      "iPhone 16 256GB",
+      "iPhone 15 Pro 128GB"
+    ]
+  },
+  {
+    "id": "QA-21",
+    "nhom_nhu_cau": "Chơi game hiệu năng cao",
+    "cau_hoi": "Cửa hàng có mẫu iPhone nào màn hình 120Hz giá rẻ nhất không?",
+    "expected_ids": [
+      "ip14pro-128"
+    ],
+    "tieu_chi_kiem_tra": "Mẫu 120Hz rẻ nhất trong kho là iPhone 14 Pro 128GB (20.990.000 VNĐ)",
+    "expected_models": [
+      "iPhone 14 Pro 128GB"
+    ]
+  },
+  {
+    "id": "QA-22",
+    "nhom_nhu_cau": "Chơi game hiệu năng cao",
+    "cau_hoi": "Mình hay cày game liên tục nhiều tiếng nên cần máy có tản nhiệt cải tiến và RAM 8GB, tầm giá 22 đến 25 triệu.",
+    "expected_ids": [
+      "ip16-128",
+      "ip16-256",
+      "ip16plus-128"
+    ],
+    "tieu_chi_kiem_tra": "Chip A18, RAM 8GB, tản nhiệt cải tiến, giá 22–25 triệu",
+    "expected_models": [
+      "iPhone 16 128GB",
+      "iPhone 16 256GB",
+      "iPhone 16 Plus 128GB"
+    ]
+  },
+  {
+    "id": "QA-23",
+    "nhom_nhu_cau": "Chơi game hiệu năng cao",
+    "cau_hoi": "Mình thích cầm máy vừa tay khoảng 6.3 inch, chip A18 Pro, màn 120Hz để leo rank Liên Quân, Tốc Chiến.",
+    "expected_ids": [
+      "ip16pro-128",
+      "ip16pro-256"
+    ],
+    "tieu_chi_kiem_tra": "Màn 6.3 inch 120Hz, chip A18 Pro",
+    "expected_models": [
+      "iPhone 16 Pro 128GB",
+      "iPhone 16 Pro 256GB"
+    ]
+  },
+  {
+    "id": "QA-24",
+    "nhom_nhu_cau": "Chơi game hiệu năng cao",
+    "cau_hoi": "Tầm giá 29–30 triệu nên lấy iPhone 15 Pro Max 256GB hay iPhone 16 Pro 256GB để chơi game?",
+    "expected_ids": [
+      "ip15pm-256",
+      "ip16pro-256"
+    ],
+    "tieu_chi_kiem_tra": "So sánh màn to 6.7 inch A17 Pro vs màn 6.3 inch A18 Pro",
+    "expected_models": [
+      "iPhone 15 Pro Max 256GB",
+      "iPhone 16 Pro 256GB"
+    ]
+  },
+  {
+    "id": "QA-25",
+    "nhom_nhu_cau": "Chơi game hiệu năng cao",
+    "cau_hoi": "Shop báo giá giúp mình iPhone 16 128GB, máy này dùng chip gì và chơi game nặng ổn không?",
+    "expected_ids": [
+      "ip16-128"
+    ],
+    "tieu_chi_kiem_tra": "Đúng model iPhone 16 128GB (21.990.000 VNĐ), chip A18",
+    "expected_models": [
+      "iPhone 16 128GB"
+    ]
+  },
+  {
+    "id": "QA-26",
+    "nhom_nhu_cau": "Chơi game hiệu năng cao",
+    "cau_hoi": "Mình cần máy khung Titan nhẹ tay để cầm chơi game lâu không mỏi, màn 120Hz, giá dưới 28 triệu.",
+    "expected_ids": [
+      "ip15pro-128",
+      "ip15pro-256",
+      "ip16pro-128"
+    ],
+    "tieu_chi_kiem_tra": "Khung Titan, màn 120Hz, giá <= 28.000.000 VNĐ",
+    "expected_models": [
+      "iPhone 15 Pro 128GB",
+      "iPhone 15 Pro 256GB",
+      "iPhone 16 Pro 128GB"
+    ]
+  },
+  {
+    "id": "QA-27",
+    "nhom_nhu_cau": "Chơi game hiệu năng cao",
+    "cau_hoi": "Có chiếc iPhone Pro Max nào giá khoảng 25.5 triệu chơi game mượt 120Hz không?",
+    "expected_ids": [
+      "ip14pm-256",
+      "ip14pm-128"
+    ],
+    "tieu_chi_kiem_tra": "iPhone 14 Pro Max 256GB (25.490.000 VNĐ), màn 120Hz",
+    "expected_models": [
+      "iPhone 14 Pro Max 256GB",
+      "iPhone 14 Pro Max 128GB"
+    ]
+  },
+  {
+    "id": "QA-28",
+    "nhom_nhu_cau": "Chơi game hiệu năng cao",
+    "cau_hoi": "Mình muốn mua máy bộ nhớ 512GB để tải nhiều game nặng như Genshin, Honkai Star Rail, cửa hàng có sẵn mẫu nào?",
+    "expected_ids": [
+      "ip15pm-512",
+      "ip16pm-512"
+    ],
+    "tieu_chi_kiem_tra": "Các bản dung lượng 512GB có sẵn trong kho",
+    "expected_models": [
+      "iPhone 15 Pro Max 512GB",
+      "iPhone 16 Pro Max 512GB"
+    ]
+  },
+  {
+    "id": "QA-29",
+    "nhom_nhu_cau": "Chơi game hiệu năng cao",
+    "cau_hoi": "iPhone 14 Pro 256GB giá bao nhiêu, chip A16 Bionic bây giờ còn chiến game 120Hz mượt không?",
+    "expected_ids": [
+      "ip14pro-256"
+    ],
+    "tieu_chi_kiem_tra": "Đúng model iPhone 14 Pro 256GB (22.990.000 VNĐ)",
+    "expected_models": [
+      "iPhone 14 Pro 256GB"
+    ]
+  },
+  {
+    "id": "QA-30",
+    "nhom_nhu_cau": "Chơi game hiệu năng cao",
+    "cau_hoi": "Tư vấn cho mình máy màn hình 6.7 inch chơi game tốt, vừa có pin trâu vừa dùng chip A18 dưới 28 triệu.",
+    "expected_ids": [
+      "ip16plus-128",
+      "ip16plus-256"
+    ],
+    "tieu_chi_kiem_tra": "Màn 6.7 inch, chip A18, giá <= 28 triệu (16 Plus)",
+    "expected_models": [
+      "iPhone 16 Plus 128GB",
+      "iPhone 16 Plus 256GB"
+    ]
+  },
+  {
+    "id": "QA-31",
+    "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+    "cau_hoi": "Mình chạy xe công nghệ ngoài đường cả ngày, cần iPhone màn hình lớn 6.7 inch pin trâu trên 4.300 mAh mà giá dưới 18 triệu.",
+    "expected_ids": [
+      "ip14plus-128"
+    ],
+    "tieu_chi_kiem_tra": "Màn 6.7 inch, pin 4325 mAh, giá 17.690.000 VNĐ (< 18 triệu)",
+    "expected_models": [
+      "iPhone 14 Plus 128GB"
+    ]
+  },
+  {
+    "id": "QA-32",
+    "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+    "cau_hoi": "Chiếc iPhone nào có thời lượng pin trâu nhất hiện nay của Apple (phát video tới 33 giờ)?",
+    "expected_ids": [
+      "ip16pm-256",
+      "ip16pm-512"
+    ],
+    "tieu_chi_kiem_tra": "iPhone 16 Pro Max (pin 4685 mAh, 33 giờ phát video)",
+    "expected_models": [
+      "iPhone 16 Pro Max 256GB",
+      "iPhone 16 Pro Max 512GB"
+    ]
+  },
+  {
+    "id": "QA-33",
+    "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+    "cau_hoi": "Tầm giá 22 triệu mình muốn mua máy pin bền dùng cả ngày không cần sạc dự phòng, màn hình lớn dễ đọc tin tức.",
+    "expected_ids": [
+      "ip15plus-128"
+    ],
+    "tieu_chi_kiem_tra": "iPhone 15 Plus 128GB (22.290.000 VNĐ, pin 4383 mAh)",
+    "expected_models": [
+      "iPhone 15 Plus 128GB"
+    ]
+  },
+  {
+    "id": "QA-34",
+    "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+    "cau_hoi": "Tư vấn giúp mình các dòng iPhone Plus màn hình 6.7 inch pin khỏe từ 20 đến 25 triệu.",
+    "expected_ids": [
+      "ip14plus-256",
+      "ip15plus-128",
+      "ip16plus-128"
+    ],
+    "tieu_chi_kiem_tra": "Các dòng Plus pin > 4300 mAh trong tầm 20–25 triệu",
+    "expected_models": [
+      "iPhone 14 Plus 256GB",
+      "iPhone 15 Plus 128GB",
+      "iPhone 16 Plus 128GB"
+    ]
+  },
+  {
+    "id": "QA-35",
+    "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+    "cau_hoi": "Mình muốn mua tặng bố mẹ máy màn hình to 6.7 inch, pin khỏe để xem YouTube và gọi Zalo, ngân sách dưới 20 triệu.",
+    "expected_ids": [
+      "ip14plus-128",
+      "ip14plus-256"
+    ],
+    "tieu_chi_kiem_tra": "iPhone 14 Plus 128GB (17.69tr) và 256GB (19.99tr)",
+    "expected_models": [
+      "iPhone 14 Plus 128GB",
+      "iPhone 14 Plus 256GB"
+    ]
+  },
+  {
+    "id": "QA-36",
+    "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+    "cau_hoi": "iPhone 16 Plus 128GB dung lượng pin bao nhiêu mAh và giá bán tại cửa hàng là bao nhiêu?",
+    "expected_ids": [
+      "ip16plus-128"
+    ],
+    "tieu_chi_kiem_tra": "Đúng model iPhone 16 Plus 128GB (4674 mAh, 24.990.000 VNĐ)",
+    "expected_models": [
+      "iPhone 16 Plus 128GB"
+    ]
+  },
+  {
+    "id": "QA-37",
+    "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+    "cau_hoi": "Giữa iPhone 15 Plus 256GB và iPhone 16 Plus 128GB giá đều quanh 25 triệu thì con nào pin trâu hơn?",
+    "expected_ids": [
+      "ip15plus-256",
+      "ip16plus-128"
+    ],
+    "tieu_chi_kiem_tra": "So sánh pin 4383 mAh (15 Plus) vs 4674 mAh (16 Plus)",
+    "expected_models": [
+      "iPhone 15 Plus 256GB",
+      "iPhone 16 Plus 128GB"
+    ]
+  },
+  {
+    "id": "QA-38",
+    "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+    "cau_hoi": "Mình hay đi công tác xa, muốn tìm máy pin trên 4.400 mAh và dùng cổng sạc USB-C cho đồng bộ dây sạc.",
+    "expected_ids": [
+      "ip15pm-256",
+      "ip15pm-512",
+      "ip16plus-128",
+      "ip16plus-256",
+      "ip16pm-256",
+      "ip16pm-512"
+    ],
+    "tieu_chi_kiem_tra": "Pin > 4400 mAh + cổng USB-C (15 PM, 16 Plus, 16 PM)",
+    "expected_models": [
+      "iPhone 15 Pro Max 256GB",
+      "iPhone 15 Pro Max 512GB",
+      "iPhone 16 Plus 128GB",
+      "iPhone 16 Plus 256GB",
+      "iPhone 16 Pro Max 256GB",
+      "iPhone 16 Pro Max 512GB"
+    ]
+  },
+  {
+    "id": "QA-39",
+    "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+    "cau_hoi": "Tầm giá 23–26 triệu có mẫu Pro Max nào pin hơn 4.300 mAh màn hình lớn không?",
+    "expected_ids": [
+      "ip14pm-128",
+      "ip14pm-256"
+    ],
+    "tieu_chi_kiem_tra": "iPhone 14 Pro Max 128GB (23.49tr) & 256GB (25.49tr), pin 4323 mAh",
+    "expected_models": [
+      "iPhone 14 Pro Max 128GB",
+      "iPhone 14 Pro Max 256GB"
+    ]
+  },
+  {
+    "id": "QA-40",
+    "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+    "cau_hoi": "Báo giá cho mình iPhone 15 Plus 256GB, pin con này dùng thực tế được bao lâu?",
+    "expected_ids": [
+      "ip15plus-256"
+    ],
+    "tieu_chi_kiem_tra": "Đúng model iPhone 15 Plus 256GB (25.290.000 VNĐ, pin 4383 mAh)",
+    "expected_models": [
+      "iPhone 15 Plus 256GB"
+    ]
+  },
+  {
+    "id": "QA-41",
+    "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+    "cau_hoi": "Mình cần máy pin trâu, màn hình lớn 6.7 inch, bộ nhớ 256GB và sạc không dây MagSafe 25W đời mới.",
+    "expected_ids": [
+      "ip16plus-256"
+    ],
+    "tieu_chi_kiem_tra": "iPhone 16 Plus 256GB (màn 6.7 inch, pin 4674 mAh, MagSafe 25W)",
+    "expected_models": [
+      "iPhone 16 Plus 256GB"
+    ]
+  },
+  {
+    "id": "QA-42",
+    "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+    "cau_hoi": "Tư vấn giúp mình mẫu iPhone pin bền trên 4.400 mAh, khung Titan nhẹ bền, tầm giá dưới 30 triệu.",
+    "expected_ids": [
+      "ip15pm-256"
+    ],
+    "tieu_chi_kiem_tra": "iPhone 15 Pro Max 256GB (29.490.000 VNĐ, pin 4422 mAh, khung Titan)",
+    "expected_models": [
+      "iPhone 15 Pro Max 256GB"
+    ]
+  },
+  {
+    "id": "QA-43",
+    "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+    "cau_hoi": "Mình thích máy màn to pin khỏe để cày phim nhưng không muốn máy quá nặng nề như dòng Pro Max, giá tầm 17–23 triệu.",
+    "expected_ids": [
+      "ip14plus-128",
+      "ip14plus-256",
+      "ip15plus-128"
+    ],
+    "tieu_chi_kiem_tra": "Các dòng Plus (14 Plus, 15 Plus) trọng lượng nhẹ, pin > 4300 mAh",
+    "expected_models": [
+      "iPhone 14 Plus 128GB",
+      "iPhone 14 Plus 256GB",
+      "iPhone 15 Plus 128GB"
+    ]
+  },
+  {
+    "id": "QA-44",
+    "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+    "cau_hoi": "iPhone 14 Plus 128GB và iPhone 15 128GB chênh nhau khoảng 2 triệu, nếu ưu tiên pin trâu thì nên lấy con nào?",
+    "expected_ids": [
+      "ip14plus-128",
+      "ip15-128"
+    ],
+    "tieu_chi_kiem_tra": "Khuyên chọn iPhone 14 Plus 128GB (pin 4325 mAh) hơn iPhone 15 (3349 mAh)",
+    "expected_models": [
+      "iPhone 14 Plus 128GB",
+      "iPhone 15 128GB"
+    ]
+  },
+  {
+    "id": "QA-45",
+    "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+    "cau_hoi": "Shop có iPhone 16 Pro Max 512GB không, dung lượng pin của máy này là bao nhiêu?",
+    "expected_ids": [
+      "ip16pm-512"
+    ],
+    "tieu_chi_kiem_tra": "Đúng model iPhone 16 Pro Max 512GB (39.990.000 VNĐ, pin 4685 mAh)",
+    "expected_models": [
+      "iPhone 16 Pro Max 512GB"
+    ]
+  },
+  {
+    "id": "QA-46",
+    "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+    "cau_hoi": "Mình là sinh viên ngân sách chỉ có khoảng 10 triệu quay đầu, cửa hàng có mẫu iPhone nào rẻ nhất không?",
+    "expected_ids": [
+      "ipse3-64",
+      "ip12-64"
+    ],
+    "tieu_chi_kiem_tra": "Các mẫu giá dưới 10 triệu: SE 3 64GB (9.49tr) và iPhone 12 64GB (9.99tr)",
+    "expected_models": [
+      "iPhone SE 3 (2022) 64GB",
+      "iPhone 12 64GB"
+    ]
+  },
+  {
+    "id": "QA-47",
+    "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+    "cau_hoi": "Mình thích điện thoại siêu nhỏ gọn cầm một tay dễ dàng, có nút Home Touch ID truyền thống, giá dưới 11 triệu.",
+    "expected_ids": [
+      "ipse3-64",
+      "ipse3-128"
+    ],
+    "tieu_chi_kiem_tra": "iPhone SE 3 (2022) 64GB & 128GB (4.7 inch, Touch ID)",
+    "expected_models": [
+      "iPhone SE 3 (2022) 64GB",
+      "iPhone SE 3 (2022) 128GB"
+    ]
+  },
+  {
+    "id": "QA-48",
+    "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+    "cau_hoi": "Tầm giá 13 đến 14 triệu muốn mua chiếc iPhone quốc dân bền đẹp, pin ổn, camera quay xóa phông tốt.",
+    "expected_ids": [
+      "ip13-128"
+    ],
+    "tieu_chi_kiem_tra": "iPhone 13 128GB (13.290.000 VNĐ)",
+    "expected_models": [
+      "iPhone 13 128GB"
+    ]
+  },
+  {
+    "id": "QA-49",
+    "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+    "cau_hoi": "Ngân sách dưới 12 triệu nhưng mình muốn màn hình OLED tai thỏ hiện đại và bộ nhớ 128GB cho thoải mái.",
+    "expected_ids": [
+      "ip12-128"
+    ],
+    "tieu_chi_kiem_tra": "iPhone 12 128GB (11.490.000 VNĐ, màn OLED 6.1 inch)",
+    "expected_models": [
+      "iPhone 12 128GB"
+    ]
+  },
+  {
+    "id": "QA-50",
+    "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+    "cau_hoi": "Mình cần mua máy lưu trữ 256GB mà chi phí tiết kiệm dưới 16 triệu đồng thì chọn mẫu nào hợp lý?",
+    "expected_ids": [
+      "ip13-256"
+    ],
+    "tieu_chi_kiem_tra": "iPhone 13 256GB (15.490.000 VNĐ)",
+    "expected_models": [
+      "iPhone 13 256GB"
+    ]
+  },
+  {
+    "id": "QA-51",
+    "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+    "cau_hoi": "So sánh giúp mình iPhone 13 128GB và iPhone 14 128GB, bỏ thêm hơn 2 triệu lấy iPhone 14 có đáng không?",
+    "expected_ids": [
+      "ip13-128",
+      "ip14-128"
+    ],
+    "tieu_chi_kiem_tra": "Đối chiếu đúng 13 128GB (13.29tr) vs 14 128GB (15.79tr, RAM 6GB, Action Mode)",
+    "expected_models": [
+      "iPhone 13 128GB",
+      "iPhone 14 128GB"
+    ]
+  },
+  {
+    "id": "QA-52",
+    "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+    "cau_hoi": "Tài chính dưới 18 triệu, mình muốn mua iPhone bản 256GB đời càng mới càng tốt, kích thước gọn 6.1 inch.",
+    "expected_ids": [
+      "ip14-256",
+      "ip13-256"
+    ],
+    "tieu_chi_kiem_tra": "iPhone 14 256GB (17.990.000 VNĐ) dưới 18 triệu",
+    "expected_models": [
+      "iPhone 14 256GB",
+      "iPhone 13 256GB"
+    ]
+  },
+  {
+    "id": "QA-53",
+    "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+    "cau_hoi": "Mình muốn trải nghiệm Dynamic Island và cổng sạc USB-C với mức giá tiết kiệm nhất dưới 20 triệu.",
+    "expected_ids": [
+      "ip15-128"
+    ],
+    "tieu_chi_kiem_tra": "iPhone 15 128GB (19.490.000 VNĐ, Dynamic Island + USB-C)",
+    "expected_models": [
+      "iPhone 15 128GB"
+    ]
+  },
+  {
+    "id": "QA-54",
+    "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+    "cau_hoi": "Cửa hàng có iPhone 12 64GB không, giá hiện tại bao nhiêu và có hỗ trợ sạc MagSafe không?",
+    "expected_ids": [
+      "ip12-64"
+    ],
+    "tieu_chi_kiem_tra": "Đúng model iPhone 12 64GB (9.990.000 VNĐ, hỗ trợ MagSafe 15W)",
+    "expected_models": [
+      "iPhone 12 64GB"
+    ]
+  },
+  {
+    "id": "QA-55",
+    "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+    "cau_hoi": "Tư vấn cho mình các mẫu iPhone giá từ 15 đến 18 triệu đồng tại cửa hàng.",
+    "expected_ids": [
+      "ip13-256",
+      "ip14-128",
+      "ip14plus-128",
+      "ip14-256"
+    ],
+    "tieu_chi_kiem_tra": "Các mẫu nằm trong khoảng giá 15.000.000 – 18.000.000 VNĐ",
+    "expected_models": [
+      "iPhone 13 256GB",
+      "iPhone 14 128GB",
+      "iPhone 14 Plus 128GB",
+      "iPhone 14 256GB"
+    ]
+  },
+  {
+    "id": "QA-56",
+    "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+    "cau_hoi": "Mình thích màu Hồng nhạt nữ tính, dùng cổng USB-C, dung lượng 256GB để chụp ảnh sống ảo, giá tầm 22–23 triệu.",
+    "expected_ids": [
+      "ip15-256",
+      "ip15plus-128"
+    ],
+    "tieu_chi_kiem_tra": "iPhone 15 256GB màu Hồng (22.490.000 VNĐ)",
+    "expected_models": [
+      "iPhone 15 256GB",
+      "iPhone 15 Plus 128GB"
+    ]
+  },
+  {
+    "id": "QA-57",
+    "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+    "cau_hoi": "iPhone SE 3 128GB hiện giá bao nhiêu, máy này dùng chip gì?",
+    "expected_ids": [
+      "ipse3-128"
+    ],
+    "tieu_chi_kiem_tra": "Đúng model iPhone SE 3 128GB (10.990.000 VNĐ, chip A15 Bionic)",
+    "expected_models": [
+      "iPhone SE 3 (2022) 128GB"
+    ]
+  },
+  {
+    "id": "QA-58",
+    "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+    "cau_hoi": "Mình muốn mua máy phụ để nghe gọi, lướt mạng mượt mà nhiều năm, giá khoảng 10–11.5 triệu thì chọn SE 3 128GB hay iPhone 12 128GB?",
+    "expected_ids": [
+      "ipse3-128",
+      "ip12-128"
+    ],
+    "tieu_chi_kiem_tra": "So sánh đúng SE 3 128GB (10.99tr) vs iPhone 12 128GB (11.49tr)",
+    "expected_models": [
+      "iPhone SE 3 (2022) 128GB",
+      "iPhone 12 128GB"
+    ]
+  },
+  {
+    "id": "QA-59",
+    "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+    "cau_hoi": "Báo giá giúp mình iPhone 14 128GB và cho biết máy có những màu nào.",
+    "expected_ids": [
+      "ip14-128"
+    ],
+    "tieu_chi_kiem_tra": "Đúng model iPhone 14 128GB (15.790.000 VNĐ, 5 màu)",
+    "expected_models": [
+      "iPhone 14 128GB"
+    ]
+  },
+  {
+    "id": "QA-60",
+    "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+    "cau_hoi": "Tầm giá 19 đến 22.5 triệu nên mua iPhone 15 128GB hay cố lên iPhone 15 256GB?",
+    "expected_ids": [
+      "ip15-128",
+      "ip15-256"
+    ],
+    "tieu_chi_kiem_tra": "So sánh dung lượng và giá 15 128GB (19.49tr) vs 15 256GB (22.49tr)",
+    "expected_models": [
+      "iPhone 15 128GB",
+      "iPhone 15 256GB"
+    ]
+  }
+]

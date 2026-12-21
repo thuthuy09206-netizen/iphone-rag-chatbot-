@@ -1,52 +1,957 @@
 [
   {
-    "id": 1,
-    "nome": "Camiseta Básica Algodão Egípcio",
-    "categoria": "Camisetas",
-    "preco": 89.90,
-    "tamanhos_disponiveis": ["P", "M", "G", "GG"],
-    "cores": ["Preto", "Branco", "Azul Marinho"],
-    "estoque_total": 45,
-    "descricao": "Camiseta 100% algodão egípcio penteado, toque macio, corte regular e alta durabilidade. Não encolhe na lavagem."
+    "id": "ipse3-64",
+    "ten_san_pham": "iPhone SE 3 (2022) 64GB",
+    "phan_khuc": "Giá Tiết Kiệm / Nhỏ Gọn",
+    "gia_ban_vnd": 9490000,
+    "bo_nho": [
+      "64GB",
+      "128GB",
+      "256GB"
+    ],
+    "mau_sac": [
+      "Đen Đêm Thâu",
+      "Trắng Ánh Sao",
+      "Đỏ (PRODUCT)RED"
+    ],
+    "ton_kho": 10,
+    "man_hinh": "4.7 inch Retina HD IPS LCD, 60Hz, nút Home Touch ID",
+    "chip": "Apple A15 Bionic (5nm)",
+    "camera": "Camera đơn 12MP, Smart HDR 4, quay video 4K 60fps",
+    "pin": "2018 mAh, sạc nhanh 20W, cổng Lightning",
+    "nhom_nhu_cau": [
+      "Phân khúc giá tiết kiệm / Phổ thông"
+    ],
+    "mo_ta": "Thiết kế siêu nhỏ gọn 4.7 inch dễ cầm một tay, chip A15 Bionic mạnh mẽ vượt tầm giá dưới 10 triệu.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Cáp sạc USB-C sang Lightning",
+      "Ốp lưng silicon chống sốc iPhone SE"
+    ]
   },
   {
-    "id": 2,
-    "nome": "Calça Jeans Slim Fit Comfort",
-    "categoria": "Calças",
-    "preco": 199.90,
-    "tamanhos_disponiveis": ["38", "40", "42", "44"],
-    "cores": ["Azul Escuro", "Preto"],
-    "estoque_total": 18,
-    "descricao": "Calça jeans modelo slim com 2% de elastano para flexibilidade. Fechamento em zíper e botão de metal reforçado."
+    "id": "ipse3-128",
+    "ten_san_pham": "iPhone SE 3 (2022) 128GB",
+    "phan_khuc": "Giá Tiết Kiệm / Nhỏ Gọn",
+    "gia_ban_vnd": 10990000,
+    "bo_nho": [
+      "64GB",
+      "128GB",
+      "256GB"
+    ],
+    "mau_sac": [
+      "Đen Đêm Thâu",
+      "Trắng Ánh Sao",
+      "Đỏ (PRODUCT)RED"
+    ],
+    "ton_kho": 8,
+    "man_hinh": "4.7 inch Retina HD IPS LCD, 60Hz, nút Home Touch ID",
+    "chip": "Apple A15 Bionic (5nm)",
+    "camera": "Camera đơn 12MP, Smart HDR 4, quay video 4K 60fps",
+    "pin": "2018 mAh, sạc nhanh 20W, cổng Lightning",
+    "nhom_nhu_cau": [
+      "Phân khúc giá tiết kiệm / Phổ thông"
+    ],
+    "mo_ta": "Bản 128GB lưu trữ thoải mái, giữ nút Home truyền thống, hiệu năng ổn định nhiều năm.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Cáp sạc USB-C sang Lightning",
+      "Kính cường lực iPhone SE 3"
+    ]
   },
   {
-    "id": 3,
-    "nome": "Jaqueta Corta-Vento Esportiva",
-    "categoria": "Casacos",
-    "preco": 249.90,
-    "tamanhos_disponiveis": ["M", "G"],
-    "cores": ["Preto", "Cinza Chumbo"],
-    "estoque_total": 0,
-    "descricao": "Jaqueta impermeável com capuz ajustável e forro térmico respirável. Ideal para dias frios e corridas."
+    "id": "ip12-64",
+    "ten_san_pham": "iPhone 12 64GB",
+    "phan_khuc": "Giá Tiết Kiệm / Phổ thông",
+    "gia_ban_vnd": 9990000,
+    "bo_nho": [
+      "64GB",
+      "128GB",
+      "256GB"
+    ],
+    "mau_sac": [
+      "Đen",
+      "Trắng",
+      "Xanh Dương",
+      "Tím",
+      "Xanh Lá"
+    ],
+    "ton_kho": 14,
+    "man_hinh": "6.1 inch Super Retina XDR OLED, 60Hz",
+    "chip": "Apple A14 Bionic (5nm)",
+    "camera": "Camera kép 12MP (Chính + Góc siêu rộng), Night Mode",
+    "pin": "2815 mAh, hỗ trợ sạc MagSafe 15W, cổng Lightning",
+    "nhom_nhu_cau": [
+      "Phân khúc giá tiết kiệm / Phổ thông"
+    ],
+    "mo_ta": "Màn hình OLED sắc nét, khung viền vuông hiện đại, mức giá dễ tiếp cận nhất trong dòng tai thỏ.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Ốp lưng trong suốt MagSafe iPhone 12",
+      "Kính cường lực viền mỏng"
+    ]
   },
   {
-    "id": 4,
-    "nome": "Tênis Casual Urban Leather",
-    "categoria": "Calçados",
-    "preco": 329.90,
-    "tamanhos_disponiveis": ["39", "40", "41", "42", "43"],
-    "cores": ["Branco", "Marrom"],
-    "estoque_total": 12,
-    "descricao": "Tênis casual confeccionado em couro sintético de alta qualidade, palmilha anti-impacto e solado de borracha vulcanizada."
+    "id": "ip12-128",
+    "ten_san_pham": "iPhone 12 128GB",
+    "phan_khuc": "Giá Tiết Kiệm / Phổ thông",
+    "gia_ban_vnd": 11490000,
+    "bo_nho": [
+      "64GB",
+      "128GB",
+      "256GB"
+    ],
+    "mau_sac": [
+      "Đen",
+      "Trắng",
+      "Xanh Dương",
+      "Tím"
+    ],
+    "ton_kho": 11,
+    "man_hinh": "6.1 inch Super Retina XDR OLED, 60Hz",
+    "chip": "Apple A14 Bionic (5nm)",
+    "camera": "Camera kép 12MP (Chính + Góc siêu rộng), Night Mode",
+    "pin": "2815 mAh, hỗ trợ sạc MagSafe 15W, cổng Lightning",
+    "nhom_nhu_cau": [
+      "Phân khúc giá tiết kiệm / Phổ thông"
+    ],
+    "mo_ta": "Dung lượng 128GB rộng rãi cho học tập và mạng xã hội, hỗ trợ 5G và sạc không dây MagSafe.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Ví da MagSafe",
+      "Ốp lưng trong suốt MagSafe iPhone 12"
+    ]
   },
   {
-    "id": 5,
-    "nome": "Bermuda Chino Sarja",
-    "categoria": "Bermudas",
-    "preco": 119.90,
-    "tamanhos_disponiveis": ["40", "42", "44"],
-    "cores": ["Cáqui", "Bege", "Verde Militar"],
-    "estoque_total": 7,
-    "descricao": "Bermuda de sarja 100% algodão, bolsos estilo faca nas laterais e bolsos embutidos traseiros. Conforto casual e elegante."
+    "id": "ip13-128",
+    "ten_san_pham": "iPhone 13 128GB",
+    "phan_khuc": "Phổ Thông Bán Chạy",
+    "gia_ban_vnd": 13290000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "mau_sac": [
+      "Đen Đêm Thâu",
+      "Trắng Ánh Sao",
+      "Hồng",
+      "Xanh Dương",
+      "Xanh Lá"
+    ],
+    "ton_kho": 20,
+    "man_hinh": "6.1 inch Super Retina XDR OLED, 60Hz, độ sáng 800 nits",
+    "chip": "Apple A15 Bionic (5nm)",
+    "camera": "Camera kép 12MP đặt chéo, chống rung cảm biến, Cinematic Mode",
+    "pin": "3240 mAh, sạc nhanh 20W, cổng Lightning",
+    "nhom_nhu_cau": [
+      "Phân khúc giá tiết kiệm / Phổ thông"
+    ],
+    "mo_ta": "Mẫu iPhone quốc dân tầm giá 13 triệu: pin tốt hơn iPhone 12, camera quay xóa phông mượt mà.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Ốp lưng MagSafe iPhone 13",
+      "Kính cường lực chống nhìn trộm"
+    ]
+  },
+  {
+    "id": "ip13-256",
+    "ten_san_pham": "iPhone 13 256GB",
+    "phan_khuc": "Phổ Thông Bán Chạy",
+    "gia_ban_vnd": 15490000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "mau_sac": [
+      "Đen Đêm Thâu",
+      "Trắng Ánh Sao",
+      "Hồng",
+      "Xanh Dương"
+    ],
+    "ton_kho": 12,
+    "man_hinh": "6.1 inch Super Retina XDR OLED, 60Hz",
+    "chip": "Apple A15 Bionic (5nm)",
+    "camera": "Camera kép 12MP đặt chéo, chống rung cảm biến, Cinematic Mode",
+    "pin": "3240 mAh, sạc nhanh 20W, cổng Lightning",
+    "nhom_nhu_cau": [
+      "Phân khúc giá tiết kiệm / Phổ thông"
+    ],
+    "mo_ta": "Bộ nhớ 256GB lưu trữ ảnh và video thoải mái mà chi phí vẫn tiết kiệm dưới 16 triệu.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Sạc dự phòng MagSafe 5000mAh",
+      "Ốp lưng MagSafe iPhone 13"
+    ]
+  },
+  {
+    "id": "ip14-128",
+    "ten_san_pham": "iPhone 14 128GB",
+    "phan_khuc": "Phổ Thông Cận Cao Cấp",
+    "gia_ban_vnd": 15790000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "mau_sac": [
+      "Đen",
+      "Trắng",
+      "Tím Nhạt",
+      "Xanh Dương",
+      "Vàng"
+    ],
+    "ton_kho": 16,
+    "man_hinh": "6.1 inch Super Retina XDR OLED, 60Hz",
+    "chip": "Apple A15 Bionic GPU 5 nhân, RAM 6GB",
+    "camera": "Camera kép 12MP, Photonic Engine chụp thiếu sáng tốt, Action Mode",
+    "pin": "3279 mAh, sạc nhanh 20W, cổng Lightning",
+    "nhom_nhu_cau": [
+      "Phân khúc giá tiết kiệm / Phổ thông"
+    ],
+    "mo_ta": "Nâng cấp RAM 6GB đa nhiệm mượt mà hơn iPhone 13, hỗ trợ phát hiện va chạm và quay chống rung Action Mode.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Ốp lưng Silicon MagSafe iPhone 14",
+      "Gói bảo hành AppleCare+"
+    ]
+  },
+  {
+    "id": "ip14-256",
+    "ten_san_pham": "iPhone 14 256GB",
+    "phan_khuc": "Phổ Thông Cận Cao Cấp",
+    "gia_ban_vnd": 17990000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "mau_sac": [
+      "Đen",
+      "Trắng",
+      "Tím Nhạt",
+      "Xanh Dương"
+    ],
+    "ton_kho": 9,
+    "man_hinh": "6.1 inch Super Retina XDR OLED, 60Hz",
+    "chip": "Apple A15 Bionic GPU 5 nhân, RAM 6GB",
+    "camera": "Camera kép 12MP, Photonic Engine chụp thiếu sáng tốt",
+    "pin": "3279 mAh, sạc nhanh 20W, cổng Lightning",
+    "nhom_nhu_cau": [
+      "Phân khúc giá tiết kiệm / Phổ thông"
+    ],
+    "mo_ta": "Phiên bản 256GB gọn nhẹ, hiệu năng ổn định trong phân khúc dưới 18 triệu đồng.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Ốp lưng trong suốt MagSafe iPhone 14",
+      "Kính cường lực Sapphire"
+    ]
+  },
+  {
+    "id": "ip14plus-128",
+    "ten_san_pham": "iPhone 14 Plus 128GB",
+    "phan_khuc": "Màn Lớn Pin Bền Bỉ",
+    "gia_ban_vnd": 17690000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "mau_sac": [
+      "Đen",
+      "Trắng",
+      "Tím Nhạt",
+      "Xanh Dương",
+      "Vàng"
+    ],
+    "ton_kho": 13,
+    "man_hinh": "6.7 inch Super Retina XDR OLED, 60Hz",
+    "chip": "Apple A15 Bionic GPU 5 nhân, RAM 6GB",
+    "camera": "Camera kép 12MP, Photonic Engine, quay 4K Dolby Vision",
+    "pin": "4325 mAh, phát video liên tục 26 giờ, cổng Lightning",
+    "nhom_nhu_cau": [
+      "Thời lượng pin bền bỉ",
+      "Phân khúc giá tiết kiệm / Phổ thông"
+    ],
+    "mo_ta": "Màn hình lớn 6.7 inch nhưng trọng lượng nhẹ, viên pin hơn 4.300 mAh cho thời gian sử dụng trọn ngày với mức giá dưới 18 triệu.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Ốp lưng MagSafe iPhone 14 Plus",
+      "Kính cường lực 6.7 inch"
+    ]
+  },
+  {
+    "id": "ip14plus-256",
+    "ten_san_pham": "iPhone 14 Plus 256GB",
+    "phan_khuc": "Màn Lớn Pin Bền Bỉ",
+    "gia_ban_vnd": 19990000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "mau_sac": [
+      "Đen",
+      "Trắng",
+      "Xanh Dương"
+    ],
+    "ton_kho": 8,
+    "man_hinh": "6.7 inch Super Retina XDR OLED, 60Hz",
+    "chip": "Apple A15 Bionic GPU 5 nhân, RAM 6GB",
+    "camera": "Camera kép 12MP, Photonic Engine, Action Mode",
+    "pin": "4325 mAh, sạc nhanh 20W, cổng Lightning",
+    "nhom_nhu_cau": [
+      "Thời lượng pin bền bỉ"
+    ],
+    "mo_ta": "Lựa chọn tối ưu cho người thích màn hình to xem phim, giải trí và pin trâu dưới 20 triệu.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Đế sạc không dây MagSafe",
+      "Ốp lưng MagSafe iPhone 14 Plus"
+    ]
+  },
+  {
+    "id": "ip14pro-128",
+    "ten_san_pham": "iPhone 14 Pro 128GB",
+    "phan_khuc": "Pro Chuyên Nghiệp",
+    "gia_ban_vnd": 20990000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "mau_sac": [
+      "Tím Đậm",
+      "Vàng",
+      "Bạc",
+      "Đen Không Gian"
+    ],
+    "ton_kho": 9,
+    "man_hinh": "6.1 inch Super Retina XDR OLED, 120Hz ProMotion, Dynamic Island",
+    "chip": "Apple A16 Bionic (4nm)",
+    "camera": "Cụm 3 camera Pro 48MP, Tele 12MP Zoom quang 3x, quay ProRAW/ProRes",
+    "pin": "3200 mAh, sạc nhanh 20W, cổng Lightning",
+    "nhom_nhu_cau": [
+      "Chụp ảnh & Quay phim chuyên nghiệp",
+      "Chơi game hiệu năng cao"
+    ],
+    "mo_ta": "Sở hữu Dynamic Island, màn hình 120Hz mượt mà và cảm biến chính 48MP Pro trong kích thước 6.1 inch gọn tay.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Ốp lưng da MagSafe iPhone 14 Pro",
+      "Gói bảo hành AppleCare+"
+    ]
+  },
+  {
+    "id": "ip14pro-256",
+    "ten_san_pham": "iPhone 14 Pro 256GB",
+    "phan_khuc": "Pro Chuyên Nghiệp",
+    "gia_ban_vnd": 22990000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "mau_sac": [
+      "Tím Đậm",
+      "Đen Không Gian",
+      "Bạc"
+    ],
+    "ton_kho": 7,
+    "man_hinh": "6.1 inch Super Retina XDR OLED, 120Hz ProMotion, Dynamic Island",
+    "chip": "Apple A16 Bionic (4nm)",
+    "camera": "Cụm 3 camera Pro 48MP, Tele 12MP Zoom quang 3x, quay ProRes 4K",
+    "pin": "3200 mAh, sạc nhanh 20W, cổng Lightning",
+    "nhom_nhu_cau": [
+      "Chụp ảnh & Quay phim chuyên nghiệp",
+      "Chơi game hiệu năng cao"
+    ],
+    "mo_ta": "Bản 256GB mở khóa quay ProRes 4K 30fps trực tiếp, màn hình 120Hz chơi game và chỉnh ảnh chuyên sâu.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Ốp lưng trong suốt MagSafe iPhone 14 Pro",
+      "Kính bảo vệ cụm camera Pro"
+    ]
+  },
+  {
+    "id": "ip14pm-128",
+    "ten_san_pham": "iPhone 14 Pro Max 128GB",
+    "phan_khuc": "Flagship Pro Max",
+    "gia_ban_vnd": 23490000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "mau_sac": [
+      "Tím Đậm",
+      "Đen Không Gian",
+      "Vàng",
+      "Bạc"
+    ],
+    "ton_kho": 10,
+    "man_hinh": "6.7 inch Super Retina XDR OLED, 120Hz ProMotion, Dynamic Island",
+    "chip": "Apple A16 Bionic (4nm)",
+    "camera": "Cụm 3 camera Pro 48MP, Zoom quang 3x, LiDAR quét chiều sâu",
+    "pin": "4323 mAh, sạc nhanh 20W, cổng Lightning",
+    "nhom_nhu_cau": [
+      "Chụp ảnh & Quay phim chuyên nghiệp",
+      "Thời lượng pin bền bỉ",
+      "Chơi game hiệu năng cao"
+    ],
+    "mo_ta": "Hội tụ đầy đủ màn hình 6.7 inch 120Hz, 3 camera Pro 48MP và viên pin lớn 4323 mAh ở mức giá dễ tiếp cận.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Ốp lưng MagSafe iPhone 14 Pro Max",
+      "Kính cường lực 6.7 inch"
+    ]
+  },
+  {
+    "id": "ip14pm-256",
+    "ten_san_pham": "iPhone 14 Pro Max 256GB",
+    "phan_khuc": "Flagship Pro Max",
+    "gia_ban_vnd": 25490000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "mau_sac": [
+      "Tím Đậm",
+      "Đen Không Gian",
+      "Bạc"
+    ],
+    "ton_kho": 8,
+    "man_hinh": "6.7 inch Super Retina XDR OLED, 120Hz ProMotion, Dynamic Island",
+    "chip": "Apple A16 Bionic (4nm)",
+    "camera": "Cụm 3 camera Pro 48MP, Zoom quang 3x, quay ProRes 4K",
+    "pin": "4323 mAh, sạc nhanh 20W, cổng Lightning",
+    "nhom_nhu_cau": [
+      "Chụp ảnh & Quay phim chuyên nghiệp",
+      "Thời lượng pin bền bỉ",
+      "Chơi game hiệu năng cao"
+    ],
+    "mo_ta": "Khung thép không gỉ sang trọng, dung lượng 256GB thoải mái quay phim 4K và chiến game đồ họa cao.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Sạc dự phòng MagSafe",
+      "Gói bảo hành AppleCare+"
+    ]
+  },
+  {
+    "id": "ip15-128",
+    "ten_san_pham": "iPhone 15 128GB",
+    "phan_khuc": "Tiêu Chuẩn Thế Hệ Mới",
+    "gia_ban_vnd": 19490000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "mau_sac": [
+      "Hồng",
+      "Xanh Dương",
+      "Xanh Lá",
+      "Vàng",
+      "Đen"
+    ],
+    "ton_kho": 18,
+    "man_hinh": "6.1 inch Super Retina XDR OLED, 60Hz, Dynamic Island, 2000 nits",
+    "chip": "Apple A16 Bionic (4nm)",
+    "camera": "Camera chính 48MP (zoom quang học 2x), Góc siêu rộng 12MP",
+    "pin": "3349 mAh, sạc nhanh 20W, cổng USB-C",
+    "nhom_nhu_cau": [
+      "Phân khúc giá tiết kiệm / Phổ thông"
+    ],
+    "mo_ta": "Chuyển sang cổng USB-C tiện lợi, màn hình Dynamic Island sáng 2000 nits cùng camera chính 48MP sắc nét.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Cáp sạc bện dù USB-C 60W",
+      "Ốp lưng trong suốt MagSafe iPhone 15"
+    ]
+  },
+  {
+    "id": "ip15-256",
+    "ten_san_pham": "iPhone 15 256GB",
+    "phan_khuc": "Tiêu Chuẩn Thế Hệ Mới",
+    "gia_ban_vnd": 22490000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "mau_sac": [
+      "Hồng",
+      "Xanh Dương",
+      "Đen",
+      "Xanh Lá"
+    ],
+    "ton_kho": 12,
+    "man_hinh": "6.1 inch Super Retina XDR OLED, 60Hz, Dynamic Island",
+    "chip": "Apple A16 Bionic (4nm)",
+    "camera": "Camera chính 48MP (zoom 2x), chụp chân dung thế hệ mới",
+    "pin": "3349 mAh, sạc nhanh 20W, cổng USB-C",
+    "nhom_nhu_cau": [
+      "Phân khúc giá tiết kiệm / Phổ thông"
+    ],
+    "mo_ta": "Mặt lưng kính pha màu nhám chống bám vân tay, cổng USB-C đồng bộ với MacBook và iPad.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Ốp lưng Silicon MagSafe iPhone 15",
+      "Kính cường lực iPhone 15"
+    ]
+  },
+  {
+    "id": "ip15plus-128",
+    "ten_san_pham": "iPhone 15 Plus 128GB",
+    "phan_khuc": "Màn Lớn Pin Bền Bỉ",
+    "gia_ban_vnd": 22290000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "mau_sac": [
+      "Hồng",
+      "Xanh Dương",
+      "Xanh Lá",
+      "Đen",
+      "Vàng"
+    ],
+    "ton_kho": 15,
+    "man_hinh": "6.7 inch Super Retina XDR OLED, 60Hz, Dynamic Island",
+    "chip": "Apple A16 Bionic (4nm)",
+    "camera": "Camera chính 48MP (zoom 2x), Góc siêu rộng 12MP",
+    "pin": "4383 mAh, sạc nhanh 20W, cổng USB-C",
+    "nhom_nhu_cau": [
+      "Thời lượng pin bền bỉ"
+    ],
+    "mo_ta": "Một trong những mẫu iPhone pin bền bỉ nhất phân khúc 22 triệu, màn hình 6.7 inch Dynamic Island và cổng USB-C.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Ốp lưng MagSafe iPhone 15 Plus",
+      "Kính cường lực 6.7 inch"
+    ]
+  },
+  {
+    "id": "ip15plus-256",
+    "ten_san_pham": "iPhone 15 Plus 256GB",
+    "phan_khuc": "Màn Lớn Pin Bền Bỉ",
+    "gia_ban_vnd": 25290000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "mau_sac": [
+      "Hồng",
+      "Đen",
+      "Xanh Dương"
+    ],
+    "ton_kho": 10,
+    "man_hinh": "6.7 inch Super Retina XDR OLED, 60Hz, Dynamic Island",
+    "chip": "Apple A16 Bionic (4nm)",
+    "camera": "Camera chính 48MP, chụp chân dung tự động lấy nét lại",
+    "pin": "4383 mAh, sạc nhanh 20W, cổng USB-C",
+    "nhom_nhu_cau": [
+      "Thời lượng pin bền bỉ"
+    ],
+    "mo_ta": "Pin 4383 mAh dùng liên tục đến ngày thứ 2, dung lượng 256GB lý tưởng cho người hay di chuyển và làm việc.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Pin dự phòng MagSafe Qi2",
+      "Ốp lưng MagSafe iPhone 15 Plus"
+    ]
+  },
+  {
+    "id": "ip15pro-128",
+    "ten_san_pham": "iPhone 15 Pro 128GB",
+    "phan_khuc": "Flagship Khung Titan",
+    "gia_ban_vnd": 24990000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "mau_sac": [
+      "Titan Tự Nhiên",
+      "Titan Xanh",
+      "Titan Trắng",
+      "Titan Đen"
+    ],
+    "ton_kho": 11,
+    "man_hinh": "6.1 inch Super Retina XDR OLED, 120Hz ProMotion",
+    "chip": "Apple A17 Pro (3nm), hỗ trợ Ray Tracing & Apple Intelligence",
+    "camera": "Cụm 3 camera Pro 48MP, Tele 12MP Zoom quang 3x, quay Log/ProRes",
+    "pin": "3274 mAh, sạc nhanh 20W, cổng USB-C 3 (10Gbps)",
+    "nhom_nhu_cau": [
+      "Chụp ảnh & Quay phim chuyên nghiệp",
+      "Chơi game hiệu năng cao"
+    ],
+    "mo_ta": "Khung Titan siêu nhẹ 187g, nút Action Button đa năng, chip A17 Pro 3nm chiến tốt game AAA và hỗ trợ Apple Intelligence.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Cáp truyền dữ liệu USB-C 3 tốc độ cao",
+      "Ốp lưng vải tinh dệt MagSafe iPhone 15 Pro"
+    ]
+  },
+  {
+    "id": "ip15pro-256",
+    "ten_san_pham": "iPhone 15 Pro 256GB",
+    "phan_khuc": "Flagship Khung Titan",
+    "gia_ban_vnd": 27990000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "mau_sac": [
+      "Titan Tự Nhiên",
+      "Titan Xanh",
+      "Titan Đen"
+    ],
+    "ton_kho": 9,
+    "man_hinh": "6.1 inch Super Retina XDR OLED, 120Hz ProMotion",
+    "chip": "Apple A17 Pro (3nm), GPU 6 nhân",
+    "camera": "Cụm 3 camera Pro 48MP, Tele 12MP Zoom quang 3x, quay ProRes 4K 60fps ra ổ cứng ngoài",
+    "pin": "3274 mAh, sạc nhanh 20W, cổng USB-C 3 (10Gbps)",
+    "nhom_nhu_cau": [
+      "Chụp ảnh & Quay phim chuyên nghiệp",
+      "Chơi game hiệu năng cao"
+    ],
+    "mo_ta": "Cấu hình Pro gọn nhẹ 6.1 inch, cổng USB-C 10Gbps xuất video trực tiếp ra SSD ngoài cho nhà sáng tạo nội dung.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Ốp lưng trong suốt MagSafe iPhone 15 Pro",
+      "Gói bảo hành AppleCare+"
+    ]
+  },
+  {
+    "id": "ip15pm-256",
+    "ten_san_pham": "iPhone 15 Pro Max 256GB",
+    "phan_khuc": "Flagship Cao Cấp",
+    "gia_ban_vnd": 29490000,
+    "bo_nho": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "mau_sac": [
+      "Titan Tự Nhiên",
+      "Titan Xanh",
+      "Titan Trắng",
+      "Titan Đen"
+    ],
+    "ton_kho": 12,
+    "man_hinh": "6.7 inch Super Retina XDR OLED, 120Hz ProMotion",
+    "chip": "Apple A17 Pro (3nm)",
+    "camera": "Chính 48MP, Góc siêu rộng 12MP, Tele 12MP Zoom quang 5x",
+    "pin": "4422 mAh, sạc nhanh 20W, cổng USB-C",
+    "nhom_nhu_cau": [
+      "Chụp ảnh & Quay phim chuyên nghiệp",
+      "Chơi game hiệu năng cao",
+      "Thời lượng pin bền bỉ"
+    ],
+    "mo_ta": "Khung Titan nhẹ bền, zoom xa 5x sắc nét, pin dùng trọn ngày dài.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Ốp lưng Silicon MagSafe iPhone 15 Pro Max",
+      "Kính bảo vệ cụm camera Titan"
+    ]
+  },
+  {
+    "id": "ip15pm-512",
+    "ten_san_pham": "iPhone 15 Pro Max 512GB",
+    "phan_khuc": "Flagship Cao Cấp",
+    "gia_ban_vnd": 34990000,
+    "bo_nho": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "mau_sac": [
+      "Titan Tự Nhiên",
+      "Titan Đen"
+    ],
+    "ton_kho": 6,
+    "man_hinh": "6.7 inch Super Retina XDR OLED, 120Hz ProMotion",
+    "chip": "Apple A17 Pro (3nm)",
+    "camera": "Chính 48MP, Góc siêu rộng 12MP, Tele 12MP Zoom quang 5x, quay Log/ProRes",
+    "pin": "4422 mAh, sạc nhanh 20W, cổng USB-C 3",
+    "nhom_nhu_cau": [
+      "Chụp ảnh & Quay phim chuyên nghiệp",
+      "Chơi game hiệu năng cao",
+      "Thời lượng pin bền bỉ"
+    ],
+    "mo_ta": "Bộ nhớ lớn 512GB chuyên dụng cho quay phim ProRes 4K, zoom quang 5x và lưu trữ hàng trăm GB dữ liệu.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 20W",
+      "Đế sạc MagSafe 2 trong 1",
+      "Gói bảo hành AppleCare+"
+    ]
+  },
+  {
+    "id": "ip16-128",
+    "ten_san_pham": "iPhone 16 128GB",
+    "phan_khuc": "Thế Hệ Mới 16 Series",
+    "gia_ban_vnd": 21990000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "mau_sac": [
+      "Xanh Lưu Ly",
+      "Xanh Mòng Két",
+      "Hồng",
+      "Trắng",
+      "Đen"
+    ],
+    "ton_kho": 22,
+    "man_hinh": "6.1 inch Super Retina XDR OLED, 60Hz, Dynamic Island",
+    "chip": "Apple A18 (3nm), RAM 8GB, tản nhiệt cải tiến",
+    "camera": "Camera kép đặt dọc 48MP Fusion + 12MP Macro, chụp ảnh không gian",
+    "pin": "3561 mAh, sạc nhanh MagSafe 25W, cổng USB-C",
+    "nhom_nhu_cau": [
+      "Chơi game hiệu năng cao"
+    ],
+    "mo_ta": "Trang bị chip A18 mới nhất, nút điều khiển Camera Control, nút Action Button và tản nhiệt tối ưu cho chơi game.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 30W",
+      "Bộ sạc MagSafe 25W thế hệ mới",
+      "Ốp lưng MagSafe hỗ trợ nút Camera Control"
+    ]
+  },
+  {
+    "id": "ip16-256",
+    "ten_san_pham": "iPhone 16 256GB",
+    "phan_khuc": "Thế Hệ Mới 16 Series",
+    "gia_ban_vnd": 24990000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "mau_sac": [
+      "Xanh Lưu Ly",
+      "Xanh Mòng Két",
+      "Hồng",
+      "Đen"
+    ],
+    "ton_kho": 15,
+    "man_hinh": "6.1 inch Super Retina XDR OLED, 60Hz, Dynamic Island",
+    "chip": "Apple A18 (3nm), RAM 8GB, hỗ trợ Apple Intelligence",
+    "camera": "Camera kép 48MP Fusion, chụp macro cận cảnh, nút Camera Control",
+    "pin": "3561 mAh, sạc nhanh MagSafe 25W, cổng USB-C",
+    "nhom_nhu_cau": [
+      "Chơi game hiệu năng cao"
+    ],
+    "mo_ta": "Hiệu năng chip A18 vượt trội đời trước 30%, hỗ trợ đầy đủ tính năng AI Apple Intelligence và dung lượng 256GB.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 30W",
+      "Ốp lưng Silicon MagSafe iPhone 16",
+      "Kính cường lực iPhone 16"
+    ]
+  },
+  {
+    "id": "ip16plus-128",
+    "ten_san_pham": "iPhone 16 Plus 128GB",
+    "phan_khuc": "Màn Lớn Pin Trâu 16 Series",
+    "gia_ban_vnd": 24990000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "mau_sac": [
+      "Xanh Lưu Ly",
+      "Xanh Mòng Két",
+      "Hồng",
+      "Trắng",
+      "Đen"
+    ],
+    "ton_kho": 14,
+    "man_hinh": "6.7 inch Super Retina XDR OLED, 60Hz, Dynamic Island",
+    "chip": "Apple A18 (3nm), RAM 8GB",
+    "camera": "Camera kép 48MP Fusion + 12MP góc siêu rộng/macro, nút Camera Control",
+    "pin": "4674 mAh, phát video 27 giờ, sạc MagSafe 25W, cổng USB-C",
+    "nhom_nhu_cau": [
+      "Thời lượng pin bền bỉ",
+      "Chơi game hiệu năng cao"
+    ],
+    "mo_ta": "Viên pin 4674 mAh kết hợp chip A18 tiết kiệm điện cho thời lượng sử dụng cực ấn tượng trong thân máy mỏng nhẹ.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 30W",
+      "Bộ sạc MagSafe 25W",
+      "Ốp lưng MagSafe iPhone 16 Plus"
+    ]
+  },
+  {
+    "id": "ip16plus-256",
+    "ten_san_pham": "iPhone 16 Plus 256GB",
+    "phan_khuc": "Màn Lớn Pin Trâu 16 Series",
+    "gia_ban_vnd": 27990000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
+    "mau_sac": [
+      "Xanh Lưu Ly",
+      "Đen",
+      "Trắng"
+    ],
+    "ton_kho": 9,
+    "man_hinh": "6.7 inch Super Retina XDR OLED, 60Hz, Dynamic Island",
+    "chip": "Apple A18 (3nm), RAM 8GB",
+    "camera": "Camera kép 48MP Fusion, nút Camera Control tiện lợi",
+    "pin": "4674 mAh, sạc nhanh MagSafe 25W, cổng USB-C",
+    "nhom_nhu_cau": [
+      "Thời lượng pin bền bỉ",
+      "Chơi game hiệu năng cao"
+    ],
+    "mo_ta": "Màn hình 6.7 inch rộng rãi, pin 4674 mAh bền bỉ cả ngày dài làm việc và giải trí cường độ cao.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 30W",
+      "Ốp lưng trong suốt MagSafe iPhone 16 Plus",
+      "Gói bảo hành AppleCare+"
+    ]
+  },
+  {
+    "id": "ip16pro-128",
+    "ten_san_pham": "iPhone 16 Pro 128GB",
+    "phan_khuc": "Flagship Pro 16 Series",
+    "gia_ban_vnd": 27990000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "mau_sac": [
+      "Titan Sa Mạc",
+      "Titan Tự Nhiên",
+      "Titan Trắng",
+      "Titan Đen"
+    ],
+    "ton_kho": 13,
+    "man_hinh": "6.3 inch Super Retina XDR OLED, 120Hz ProMotion, viền siêu mỏng",
+    "chip": "Apple A18 Pro (3nm), Neural Engine 16 nhân",
+    "camera": "Chính 48MP Fusion, Góc siêu rộng 48MP, Tele 12MP Zoom quang 5x, quay 4K 120fps",
+    "pin": "3582 mAh, sạc nhanh MagSafe 25W, cổng USB-C 3",
+    "nhom_nhu_cau": [
+      "Chụp ảnh & Quay phim chuyên nghiệp",
+      "Chơi game hiệu năng cao"
+    ],
+    "mo_ta": "Nâng cấp zoom quang 5x như bản Pro Max trong kích thước 6.3 inch vừa tay, quay slow-motion 4K 120fps chuẩn điện ảnh.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 30W",
+      "Ốp lưng Silicon MagSafe iPhone 16 Pro",
+      "Kính cường lực viền siêu mỏng 6.3 inch"
+    ]
+  },
+  {
+    "id": "ip16pro-256",
+    "ten_san_pham": "iPhone 16 Pro 256GB",
+    "phan_khuc": "Flagship Pro 16 Series",
+    "gia_ban_vnd": 30990000,
+    "bo_nho": [
+      "128GB",
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "mau_sac": [
+      "Titan Sa Mạc",
+      "Titan Tự Nhiên",
+      "Titan Đen"
+    ],
+    "ton_kho": 10,
+    "man_hinh": "6.3 inch Super Retina XDR OLED, 120Hz ProMotion",
+    "chip": "Apple A18 Pro (3nm), tản nhiệt khung nhôm-titan",
+    "camera": "Bộ đôi camera 48MP + Tele 5x Tetraprism, 4 micro chuẩn phòng thu, quay 4K 120fps",
+    "pin": "3582 mAh, sạc nhanh MagSafe 25W, cổng USB-C 3",
+    "nhom_nhu_cau": [
+      "Chụp ảnh & Quay phim chuyên nghiệp",
+      "Chơi game hiệu năng cao"
+    ],
+    "mo_ta": "Màu Titan Sa Mạc thời thượng, chip A18 Pro cực mạnh cho dựng phim 4K 120fps và chơi game 120Hz ổn định.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 30W",
+      "Bộ sạc MagSafe 25W",
+      "Gói bảo hành AppleCare+"
+    ]
+  },
+  {
+    "id": "ip16pm-256",
+    "ten_san_pham": "iPhone 16 Pro Max 256GB",
+    "phan_khuc": "Flagship Đầu Bảng",
+    "gia_ban_vnd": 33990000,
+    "bo_nho": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "mau_sac": [
+      "Titan Sa Mạc",
+      "Titan Tự Nhiên",
+      "Titan Trắng",
+      "Titan Đen"
+    ],
+    "ton_kho": 15,
+    "man_hinh": "6.9 inch Super Retina XDR OLED, 120Hz ProMotion, viền mỏng nhất của Apple",
+    "chip": "Apple A18 Pro (3nm)",
+    "camera": "Chính 48MP Fusion, Góc siêu rộng 48MP, Tele 12MP Zoom quang 5x, quay 4K 120fps Dolby Vision",
+    "pin": "4685 mAh, phát video lên tới 33 giờ, sạc MagSafe 25W, cổng USB-C 3",
+    "nhom_nhu_cau": [
+      "Chụp ảnh & Quay phim chuyên nghiệp",
+      "Chơi game hiệu năng cao",
+      "Thời lượng pin bền bỉ"
+    ],
+    "mo_ta": "Đỉnh cao công nghệ của Apple: màn hình 6.9 inch siêu lớn, pin trâu nhất lịch sử iPhone và cụm camera 4K 120fps.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 30W",
+      "Ốp lưng Silicon MagSafe iPhone 16 Pro Max",
+      "Gói bảo hành AppleCare+"
+    ]
+  },
+  {
+    "id": "ip16pm-512",
+    "ten_san_pham": "iPhone 16 Pro Max 512GB",
+    "phan_khuc": "Flagship Đầu Bảng",
+    "gia_ban_vnd": 39990000,
+    "bo_nho": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
+    "mau_sac": [
+      "Titan Sa Mạc",
+      "Titan Đen",
+      "Titan Tự Nhiên"
+    ],
+    "ton_kho": 7,
+    "man_hinh": "6.9 inch Super Retina XDR OLED, 120Hz ProMotion",
+    "chip": "Apple A18 Pro (3nm)",
+    "camera": "Chính 48MP Fusion, Góc siêu rộng 48MP, Tele 12MP Zoom quang 5x, 4 micro chuẩn studio",
+    "pin": "4685 mAh, sạc nhanh MagSafe 25W, cổng USB-C 3 (10Gbps)",
+    "nhom_nhu_cau": [
+      "Chụp ảnh & Quay phim chuyên nghiệp",
+      "Chơi game hiệu năng cao",
+      "Thời lượng pin bền bỉ"
+    ],
+    "mo_ta": "Phiên bản 512GB toàn diện nhất cho nhà làm phim, game thủ chuyên nghiệp và người dùng cao cấp.",
+    "phu_kien_goi_y": [
+      "Củ sạc nhanh Apple USB-C 30W",
+      "Bộ sạc MagSafe 25W",
+      "Gói bảo hành AppleCare+"
+    ]
   }
 ]

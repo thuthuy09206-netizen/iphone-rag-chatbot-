@@ -1,0 +1,1210 @@
+{
+  "summary": {
+    "total_questions": 60,
+    "precision_at_3_pct": 81.11,
+    "faithfulness_pct": 93.33,
+    "avg_latency_sec": 1.02,
+    "success_rate_pct": 93.33
+  },
+  "details": [
+    {
+      "id": "QA-01",
+      "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+      "cau_hoi": "Mình hay đi du lịch và quay vlog, cần iPhone có camera zoom quang 5x, ngân sách dưới 30 triệu thì nên chọn máy nào?",
+      "expected_ids": [
+        "ip15pm-256",
+        "ip16pro-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip15pm-256",
+        "ip15pm-512",
+        "ip16pro-128"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.03,
+      "success": true,
+      "answer": "Chào bạn, với nhu cầu đi du lịch, quay vlog, thích zoom quang 5x và ngân sách dưới 30 triệu đồng, chiếc **iPhone 15 Pro Max 256GB** là lựa chọn hoàn hảo nhất dành cho bạn!\n\n* **Giá bán:** 29.490.000 VNĐ\n* **Điểm mạnh phù hợp:** Máy sở hữu màn hình lớn 6.7 inch hiển thị xuất sắc, chip A17 Pro mạnh mẽ và đặc biệt là hệ thống camera có ống kính Tele zoom quang 5x cùng dung lượng pin lớn (4422 mAh), rất lý tưởng để quay phim, chụp ảnh suốt cả ngày dài khi đi du lịch.\n\nĐể bảo vệ máy và tối ưu hóa trải nghiệm quay vlog, bạn có thể cân nhắc thêm các phụ kiện tương thích như:\n* **Củ sạc nhanh Apple USB-C 20W**\n* **Ốp lưng Silicon MagSafe iPhone 15 Pro Max**\n\nBạn có muốn chốt mẫu máy này luôn không ạ?"
+    },
+    {
+      "id": "QA-02",
+      "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+      "cau_hoi": "Tư vấn giúp mình iPhone 3 camera Pro có quay ProRes 4K, tầm giá khoảng 21 đến 23 triệu.",
+      "expected_ids": [
+        "ip14pro-128",
+        "ip14pro-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip14pro-256",
+        "ip15pro-256",
+        "ip15pro-128"
+      ],
+      "precision_at_3": 50.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.89,
+      "success": true,
+      "answer": "Chào bạn, với tầm giá khoảng 21 đến 23 triệu và yêu cầu máy có cụm 3 camera Pro hỗ trợ quay ProRes 4K, mẫu iPhone phù hợp nhất dành cho bạn là:\n\n* **iPhone 14 Pro 256GB** | **Giá: 22.990.000 VNĐ**\n  * **Điểm mạnh:** Trang bị cụm 3 camera Pro 48MP chất lượng cao, hỗ trợ quay ProRes 4K sắc nét và dung lượng lưu trữ rộng rãi 256GB rất thoải mái để lưu video nặng. Máy sở hữu màn hình Dynamic Island 120Hz mượt mà và hiệu năng mạnh mẽ từ chip A16 Bionic.\n\nĐể bảo vệ và tối ưu trải nghiệm, bạn có thể kết hợp thêm phụ kiện: **Củ sạc nhanh Apple USB-C 20W** và **Ốp lưng trong suốt MagSafe iPhone 14 Pro**. \n\nBạn có muốn chốt chiếc máy này luôn không ạ?"
+    },
+    {
+      "id": "QA-03",
+      "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+      "cau_hoi": "Mình làm sáng tạo nội dung TikTok, muốn mua iPhone 15 Pro bản 256GB để xuất video trực tiếp ra ổ cứng ngoài, giá bao nhiêu?",
+      "expected_ids": [
+        "ip15pro-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip15pro-256",
+        "ip15-256",
+        "ip14pro-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.84,
+      "success": true,
+      "answer": "Chào bạn, để làm sáng tạo nội dung TikTok và xuất video trực tiếp ra ổ cứng ngoài, mẫu **iPhone 15 Pro 256GB** là sự lựa chọn hoàn hảo nhờ trang bị cổng USB-C 3 tốc độ cao và khả năng quay ProRes 4K chuyên nghiệp. \n\n* **Tên máy:** iPhone 15 Pro 256GB\n* **Giá bán:** 27.990.000 VNĐ\n\nĐể tối ưu trải nghiệm quay chụp, mình gợi ý bạn dùng kèm **Củ sạc nhanh Apple USB-C 20W** và **Ốp lưng trong suốt MagSafe iPhone 15 Pro**. Bạn có cần mình hỗ trợ thêm thông tin gì không?"
+    },
+    {
+      "id": "QA-04",
+      "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+      "cau_hoi": "Có mẫu iPhone nào quay được video slow-motion 4K 120fps chuẩn điện ảnh không shop?",
+      "expected_ids": [
+        "ip16pro-128",
+        "ip16pro-256",
+        "ip16pm-256",
+        "ip16pm-512"
+      ],
+      "retrieved_top3_ids": [
+        "ip16pm-256",
+        "ip16pro-256",
+        "ip16pro-128"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.53,
+      "success": true,
+      "answer": "Chào bạn, các dòng iPhone hỗ trợ quay video 4K 120fps chuẩn điện ảnh hiện có sẵn tại cửa hàng là:\n\n1. **iPhone 16 Pro Max 256GB** – Giá: **33.990.000 VNĐ**\n   * *Điểm mạnh:* Màn hình lớn 6.9 inch, chip Apple A18 Pro mạnh mẽ, camera 48MP Fusion và quay 4K 120fps Dolby Vision cực sắc nét, pin dùng lên tới 33 giờ.\n   * *Phụ kiện gợi ý:* Củ sạc nhanh Apple USB-C 30W và Ốp lưng Silicon MagSafe iPhone 16 Pro Max.\n\n2. **iPhone 16 Pro 256GB** – Giá: **30.990.000 VNĐ**\n   * *Điểm mạnh:* Thiết kế gọn gàng hơn với màn hình 6.3 inch, chip A18 Pro, trang bị 4 micro chuẩn phòng thu kết hợp khả năng quay 4K 120fps.\n   * *Phụ kiện gợi ý:* Củ sạc nhanh Apple USB-C 30W và Bộ sạc MagSafe 25W.\n\n3. **iPhone 16 Pro 128GB** – Giá: **27.990.000 VNĐ**\n   * *Điểm mạnh:* Cấu hình tương tự bản 256GB nhưng tối ưu chi phí hơn với dung lượng 128GB, hỗ trợ đầy đủ cụm camera quay 4K 120fps và chip A18 Pro.\n   * *Phụ kiện gợi ý:* Củ sạc nhanh Apple USB-C 30W và Kính cường lực viền siêu mỏng 6.3 inch.\n\nBạn có muốn ghé shop để trải nghiệm trực tiếp các mẫu máy này không ạ?"
+    },
+    {
+      "id": "QA-05",
+      "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+      "cau_hoi": "Mình thích chụp ảnh chân dung và phong cảnh đẹp, thích máy nhỏ gọn 6.1 inch nhưng phải là bản Pro dưới 25 triệu.",
+      "expected_ids": [
+        "ip14pro-128",
+        "ip14pro-256",
+        "ip15pro-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip15pro-256",
+        "ip14pro-256",
+        "ip16-256"
+      ],
+      "precision_at_3": 33.33,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.88,
+      "success": true,
+      "answer": "Chào bạn, với nhu cầu máy nhỏ gọn 6.1 inch, là bản Pro, giá dưới 25 triệu và chuyên chụp ảnh chân dung, phong cảnh, mình xin gợi ý mẫu **iPhone 15 Pro 128GB** có giá **24.990.000 VNĐ**.\n\nMáy sở hữu cụm 3 camera Pro 48MP và ống kính Tele 12MP hỗ trợ zoom quang 3x cực kỳ sắc nét, rất phù hợp để bạn chụp chân dung xóa phông hay bắt trọn phong cảnh đẹp. \n\nĐể trải nghiệm trọn vẹn hơn, bạn có thể tham khảo thêm phụ kiện tương thích như **Củ sạc nhanh Apple USB-C 20W** và **Ốp lưng vải tinh dệt MagSafe iPhone 15 Pro**."
+    },
+    {
+      "id": "QA-06",
+      "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+      "cau_hoi": "Tài chính dư dả khoảng 34 triệu, muốn lấy chiếc iPhone quay phim chụp ảnh đỉnh nhất hiện nay của shop.",
+      "expected_ids": [
+        "ip16pm-256",
+        "ip15pm-512"
+      ],
+      "retrieved_top3_ids": [
+        "ip15pm-512",
+        "ip16pm-256",
+        "ip14pm-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.98,
+      "success": true,
+      "answer": "Với tài chính khoảng 34 triệu đồng và nhu cầu quay phim chụp ảnh đỉnh nhất hiện nay, chiếc máy hoàn hảo dành cho bạn là **iPhone 16 Pro Max 256GB** có giá **33.990.000 VNĐ**. \n\nĐiểm mạnh phù hợp với nhu cầu của bạn:\n* Sở hữu màn hình lớn 6.9 inch viền siêu mỏng và chip Apple A18 Pro mạnh mẽ.\n* Hệ thống camera cực đỉnh: Camera chính 48MP Fusion, camera góc siêu rộng nâng cấp lên 48MP và Tele 12MP zoom quang 5x.\n* Hỗ trợ quay video chuyên nghiệp 4K 120fps Dolby Vision sắc nét mượt mà.\n* Pin trâu phát video lên tới 33 giờ và hỗ trợ sạc MagSafe 25W.\n\nĐể trải nghiệm tốt nhất, bạn có thể kết hợp thêm **Củ sạc nhanh Apple USB-C 30W** và **Ốp lưng Silicon MagSafe iPhone 16 Pro Max**. Bạn thấy mẫu này thế nào ạ?"
+    },
+    {
+      "id": "QA-07",
+      "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+      "cau_hoi": "So sánh giúp mình camera của iPhone 15 Pro 128GB và iPhone 16 Pro 128GB, con nào zoom xa tốt hơn?",
+      "expected_ids": [
+        "ip15pro-128",
+        "ip16pro-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip16pro-128",
+        "ip15pro-128",
+        "ip16-128"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.82,
+      "success": true,
+      "answer": "Chào bạn, để so sánh về khả năng zoom xa thì **iPhone 16 Pro 128GB** (giá **27.990.000 VNĐ**) có phần vượt trội hơn nhờ sở hữu camera Tele 12MP với **Zoom quang 5x**, trong khi **iPhone 15 Pro 128GB** (giá **24.990.000 VNĐ**) chỉ có Zoom quang 3x. \n\nNgoài ra, iPhone 16 Pro còn được nâng cấp camera góc siêu rộng lên đến 48MP và hỗ trợ quay video 4K 120fps cực kỳ sắc nét. \n\nĐể bảo vệ và tối ưu trải nghiệm cho máy mới, bạn có thể tham khảo thêm phụ kiện chính hãng tương thích:\n* Cho iPhone 16 Pro: *Củ sạc nhanh Apple USB-C 30W* và *Ốp lưng Silicon MagSafe iPhone 16 Pro*.\n* Cho iPhone 15 Pro: *Củ sạc nhanh Apple USB-C 20W* và *Ốp lưng vải tinh dệt MagSafe iPhone 15 Pro*.\n\nBạn cần tư vấn thêm mẫu nào không ạ?"
+    },
+    {
+      "id": "QA-08",
+      "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+      "cau_hoi": "Mình hay chụp ảnh sản phẩm trong nhà cần cảm biến LiDAR quét chiều sâu và 3 camera 48MP, giá tầm 23–26 triệu.",
+      "expected_ids": [
+        "ip14pm-128",
+        "ip14pm-256",
+        "ip15pro-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip14pm-128",
+        "ip14pm-256",
+        "ip14pro-256"
+      ],
+      "precision_at_3": 66.67,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.96,
+      "success": true,
+      "answer": "Chào bạn, với nhu cầu chụp ảnh sản phẩm cần cảm biến LiDAR và 3 camera 48MP cùng mức giá từ 23 đến 26 triệu đồng, chiếc **iPhone 14 Pro Max 128GB** có giá **23.490.000 VNĐ** là sự lựa chọn hoàn hảo dành cho bạn. \n\nMáy sở hữu cụm 3 camera Pro 48MP sắc nét, tích hợp cảm biến LiDAR hỗ trợ quét chiều sâu cực tốt cho việc chụp ảnh trong nhà. \n\nĐể bảo vệ máy và tối ưu hóa quá trình sử dụng, mình gợi ý bạn dùng kèm **Củ sạc nhanh Apple USB-C 20W** và **Ốp lưng MagSafe iPhone 14 Pro Max**. \n\nNếu bạn cần thêm dung lượng để lưu trữ ảnh, phiên bản **iPhone 14 Pro Max 256GB** với giá **25.490.000 VNĐ** cũng nằm trong khoảng ngân sách của bạn đấy ạ!"
+    },
+    {
+      "id": "QA-09",
+      "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+      "cau_hoi": "Cửa hàng có iPhone 16 Pro 256GB màu Titan Sa Mạc không, thông số camera có gì nổi bật?",
+      "expected_ids": [
+        "ip16pro-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip16pro-256",
+        "ip14pro-256",
+        "ip15pro-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.99,
+      "success": true,
+      "answer": "Chào bạn, cửa hàng hiện có sẵn **iPhone 16 Pro 256GB** chính hãng với giá **30.990.000 VNĐ**. \n\nĐiểm nổi bật nhất về camera của máy là cụm camera 48MP kết hợp ống kính Tele 5x Tetraprism, hỗ trợ quay video 4K ở tốc độ 120fps siêu mượt và được trang bị tới 4 micro chuẩn phòng thu cực kỳ chuyên nghiệp.\n\nĐể trải nghiệm trọn vẹn, bạn có thể tham khảo thêm phụ kiện tương thích như **Củ sạc nhanh Apple USB-C 30W** và **Gói bảo hành AppleCare+**. Bạn có muốn đặt mua luôn không ạ?"
+    },
+    {
+      "id": "QA-10",
+      "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+      "cau_hoi": "Mình cần lưu trữ video 4K ProRes cực nhiều nên tìm bản 512GB của dòng Pro Max, shop có những mẫu nào?",
+      "expected_ids": [
+        "ip15pm-512",
+        "ip16pm-512"
+      ],
+      "retrieved_top3_ids": [
+        "ip15pm-512",
+        "ip16pm-512",
+        "ip15pm-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.18,
+      "success": true,
+      "answer": "Chào bạn, để đáp ứng nhu cầu lưu trữ video 4K ProRes cực nhiều, bên mình có sẵn 2 mẫu iPhone Pro Max phiên bản 512GB rất phù hợp:\n\n1. **iPhone 16 Pro Max 512GB** – Giá: **39.990.000 VNĐ**\n   * **Điểm mạnh:** Màn hình lớn 6.9 inch, chip A18 Pro mạnh mẽ, camera góc siêu rộng nâng cấp lên 48MP và 4 micro chuẩn studio, hỗ trợ quay chụp cực đỉnh.\n   * **Phụ kiện gợi ý:** Củ sạc nhanh Apple USB-C 30W và Bộ sạc MagSafe 25W.\n\n2. **iPhone 15 Pro Max 512GB** – Giá: **34.990.000 VNĐ**\n   * **Điểm mạnh:** Trang bị chip A17 Pro (3nm), hệ thống camera chuyên nghiệp hỗ trợ quay Log/ProRes và cổng USB-C tốc độ cao giúp truyền xuất dữ liệu video nặng rất nhanh chóng.\n   * **Phụ kiện gợi ý:** Củ sạc nhanh Apple USB-C 20W và Đế sạc MagSafe 2 trong 1.\n\nBạn thích mẫu nào trong hai lựa chọn trên để mình hỗ trợ lên đơn luôn nhé ạ?"
+    },
+    {
+      "id": "QA-11",
+      "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+      "cau_hoi": "Tầm giá 25 triệu quay đầu, muốn mua máy Pro Max có 3 camera để chụp ảnh gia đình sắc nét.",
+      "expected_ids": [
+        "ip14pm-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip14pm-256",
+        "ip15pm-256",
+        "ip16pm-256"
+      ],
+      "precision_at_3": 0.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.98,
+      "success": true,
+      "answer": "Với tầm giá 25 triệu quay đầu, em xin gợi ý cho anh/chị mẫu **iPhone 14 Pro Max 256GB** chính hãng có giá **25.490.000 VNĐ** (rất sát với ngân sách của mình).\n\nMáy sở hữu cụm 3 camera Pro 48MP cao cấp, hỗ trợ zoom quang 3x và quay phim ProRes 4K cực kỳ sắc nét, giúp anh/chị lưu giữ trọn vẹn từng khoảnh khắc sum họp của gia đình. Ngoài ra, máy còn có màn hình lớn 6.7 inch hiển thị đẹp và viên pin khỏe 4323 mAh dùng thoải mái cả ngày.\n\nĐể bảo vệ và tối ưu trải nghiệm, anh/chị có thể trang bị thêm **Củ sạc nhanh Apple USB-C 20W** và **Sạc dự phòng MagSafe** nhé ạ!"
+    },
+    {
+      "id": "QA-12",
+      "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+      "cau_hoi": "Mình thích nút điều khiển Camera Control mới trên iPhone 16 series để chụp nhanh, nên chọn bản nào dưới 28 triệu?",
+      "expected_ids": [
+        "ip16-128",
+        "ip16-256",
+        "ip16plus-128",
+        "ip16pro-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip16-128",
+        "ip16pro-128",
+        "ip16-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.56,
+      "success": true,
+      "answer": "Chào bạn! Với mức giá dưới 28 triệu và yêu thích nút Camera Control mới trên iPhone 16 series, bạn có rất nhiều lựa chọn tuyệt vời trong kho hàng chính hãng:\n\n1. **iPhone 16 128GB** – Giá: **21.990.000 VNĐ**\n   * *Điểm mạnh:* Nhỏ gọn 6.1 inch, chip A18 mạnh mẽ hỗ trợ Apple Intelligence, trang bị nút Camera Control tiện lợi và cụm camera kép 48MP Fusion.\n   * *Phụ kiện gợi ý:* Củ sạc nhanh Apple USB-C 30W và Ốp lưng MagSafe hỗ trợ nút Camera Control.\n\n2. **iPhone 16 256GB** – Giá: **24.990.000 VNĐ**\n   * *Điểm mạnh:* Không gian lưu trữ lớn hơn gấp đôi (256GB) để bạn thoải mái lưu trữ ảnh/video chụp từ nút Camera Control, màn hình 6.1 inch và chip A18.\n   * *Phụ kiện gợi ý:* Củ sạc nhanh Apple USB-C 30W và Kính cường lực iPhone 16.\n\n3. **iPhone 16 Plus 256GB** – Giá: **27.990.000 VNĐ**\n   * *Điểm mạnh:* Màn hình lớn 6.7 inch hiển thị cực đã, bộ nhớ 256GB và viên pin khủng 4674 mAh giúp bạn thỏa sức chụp ảnh cả ngày dài với nút Camera Control.\n   * *Phụ kiện gợi ý:* Củ sạc nhanh Apple USB-C 30W và Ốp lưng trong suốt MagSafe iPhone 16 Plus.\n\n4. **iPhone 16 Pro 128GB** – Giá: **27.990.000 VNĐ**\n   * *Điểm mạnh:* Dòng cao cấp với chip A18 Pro, màn hình 120Hz ProMotion mượt mà, camera chuyên nghiệp (có ống kính Tele zoom 5x) và tất nhiên không thể thiếu nút Camera Control.\n   * *Phụ kiện gợi ý:* Củ sạc nhanh Apple USB-C 30W và Ốp lưng Silicon MagSafe iPhone 16 Pro.\n\nBạn thích phiên bản dung lượng lớn, màn hình to hay dòng Pro cao cấp hơn để mình tư vấn chi tiết hơn nhé!"
+    },
+    {
+      "id": "QA-13",
+      "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+      "cau_hoi": "iPhone 14 Pro Max 256GB hiện giá bao nhiêu và quay video có hỗ trợ ProRes 4K không?",
+      "expected_ids": [
+        "ip14pm-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip14pm-256",
+        "ip14pro-256",
+        "ip16pm-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.92,
+      "success": true,
+      "answer": "Chào bạn, chiếc **iPhone 14 Pro Max 256GB** chính hãng hiện có giá là **25.490.000 VNĐ**. \n\nMáy hoàn toàn hỗ trợ quay video ProRes 4K cực kỳ sắc nét nhờ cụm 3 camera Pro 48MP và chip Apple A16 Bionic mạnh mẽ. \n\nĐể tối ưu trải nghiệm sử dụng và bảo vệ máy, bạn có thể tham khảo thêm các phụ kiện tương thích như:\n* **Củ sạc nhanh Apple USB-C 20W**\n* **Gói bảo hành AppleCare+**\n\nBạn có cần mình hỗ trợ thêm thông tin nào không ạ?"
+    },
+    {
+      "id": "QA-14",
+      "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+      "cau_hoi": "Giữa iPhone 15 Pro Max 256GB và iPhone 16 Pro Max 256GB thì nâng cấp camera khác nhau điểm nào?",
+      "expected_ids": [
+        "ip15pm-256",
+        "ip16pm-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip16pm-256",
+        "ip15pm-256",
+        "ip14pm-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.18,
+      "success": true,
+      "answer": "Chào bạn, để so sánh về khả năng quay chụp giữa hai dòng máy này:\n\n- **iPhone 15 Pro Max 256GB** (Giá: 29.490.000 VNĐ): Sở hữu camera chính 48MP, góc siêu rộng 12MP và camera tele 12MP hỗ trợ zoom quang 5x. \n- **iPhone 16 Pro Max 256GB** (Giá: 33.990.000 VNĐ): Được nâng cấp mạnh mẽ hơn với camera chính **48MP Fusion**, camera góc siêu rộng được đẩy lên **48MP**, tele 12MP zoom quang 5x và đặc biệt có khả năng **quay video 4K 120fps Dolby Vision** cực kỳ sắc nét và mượt mà.\n\nNếu bạn cần một hệ thống camera đỉnh cao, nhiều chi tiết hơn ở góc siêu rộng và khả năng quay phim chuyên nghiệp, iPhone 16 Pro Max là lựa chọn rất đáng cân nhắc.\n\nĐể tối ưu trải nghiệm, bạn có thể tham khảo thêm các phụ kiện tương thích như: **Củ sạc nhanh Apple USB-C 30W** và **Ốp lưng Silicon MagSafe**. Bạn cần mình tư vấn chi tiết hơn về mẫu nào không ạ?"
+    },
+    {
+      "id": "QA-15",
+      "nhom_nhu_cau": "Chụp ảnh & Quay phim chuyên nghiệp",
+      "cau_hoi": "Mình muốn mua máy có camera góc siêu rộng 48MP để chụp kiến trúc và phong cảnh sắc nét.",
+      "expected_ids": [
+        "ip16pro-128",
+        "ip16pro-256",
+        "ip16pm-256",
+        "ip16pm-512"
+      ],
+      "retrieved_top3_ids": [
+        "ip16pm-256",
+        "ip15pm-256",
+        "ip16pm-512"
+      ],
+      "precision_at_3": 66.67,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.39,
+      "success": true,
+      "answer": "Chào bạn, để chụp kiến trúc và phong cảnh sắc nét với camera góc siêu rộng 48MP nâng cấp, tôi xin gợi ý cho bạn 2 mẫu máy rất phù hợp trong kho hàng:\n\n1. **iPhone 16 Pro Max 256GB** – Giá: **33.990.000 VNĐ**\n   * **Điểm mạnh:** Sở hữu camera góc siêu rộng lên đến **48MP** (vượt trội hơn hẳn thế hệ trước), kết hợp màn hình lớn 6.9 inch sắc nét giúp bạn dễ dàng căn góc, bố cục các bức ảnh phong cảnh và kiến trúc cực kỳ chi tiết.\n   * **Phụ kiện gợi ý:** Củ sạc nhanh Apple USB-C 30W và Ốp lưng Silicon MagSafe iPhone 16 Pro Max.\n\n2. **iPhone 16 Pro Max 512GB** – Giá: **39.990.000 VNĐ**\n   * **Điểm mạnh:** Giữ nguyên cụm camera đỉnh cao với góc siêu rộng 48MP và chip A18 Pro mạnh mẽ, phiên bản này mang lại dung lượng lưu trữ lớn 512GB cực kỳ thoải mái để lưu trữ hàng ngàn bức ảnh độ phân giải cao và video 4K.\n   * **Phụ kiện gợi ý:** Củ sạc nhanh Apple USB-C 30W và Gói bảo hành AppleCare+.\n\nBạn có muốn chọn một trong hai phiên bản này để trải nghiệm khả năng chụp ảnh tuyệt vời không?"
+    },
+    {
+      "id": "QA-16",
+      "nhom_nhu_cau": "Chơi game hiệu năng cao",
+      "cau_hoi": "Mình hay chơi Genshin Impact và PUBG Mobile, cần iPhone màn hình 120Hz mượt mà, ngân sách khoảng 21–24 triệu.",
+      "expected_ids": [
+        "ip14pro-128",
+        "ip14pro-256",
+        "ip14pm-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip16-128",
+        "ip12-64",
+        "ip14-256"
+      ],
+      "precision_at_3": 0.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.98,
+      "success": true,
+      "answer": "Chào bạn, hiện tại tất cả các dòng iPhone chính hãng trong tầm giá 21–24 triệu của cửa hàng (như iPhone 16 128GB giá 21.990.000 VNĐ) đều sở hữu màn hình 6.0 - 6.1 inch Super Retina XDR OLED với tần số quét 60Hz tiêu chuẩn, chưa có mức 120Hz. \n\nTuy nhiên, với nhu cầu chơi game nặng như Genshin Impact và PUBG Mobile, chiếc **iPhone 16 128GB** có giá **21.990.000 VNĐ** là sự lựa chọn cực kỳ phù hợp trong ngân sách của bạn. Máy sở hữu chip Apple A18 (3nm) mạnh mẽ, RAM 8GB cùng hệ thống tản nhiệt cải tiến giúp chiến game mượt mà và ổn định.\n\nĐể trải nghiệm chơi game tốt nhất, bạn có thể cân nhắc trang bị thêm **Củ sạc nhanh Apple USB-C 30W** và **Ốp lưng MagSafe hỗ trợ nút Camera Control** nhé!"
+    },
+    {
+      "id": "QA-17",
+      "nhom_nhu_cau": "Chơi game hiệu năng cao",
+      "cau_hoi": "Tư vấn cho mình mẫu iPhone chạy chip A18 mới nhất để chơi game nặng mà giá mềm nhất có thể.",
+      "expected_ids": [
+        "ip16-128",
+        "ip16-256",
+        "ip16plus-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip16-256",
+        "ip16-128",
+        "ip16plus-128"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.93,
+      "success": true,
+      "answer": "Chào bạn, để chơi game nặng với chip Apple A18 mới nhất và có mức giá \"mềm\" nhất trong kho hàng, mẫu máy phù hợp nhất dành cho bạn là **iPhone 16 128GB** với giá **21.990.000 VNĐ**.\n\n**Điểm mạnh phù hợp với nhu cầu:**\n* Máy được trang bị chip **Apple A18 (3nm)** mạnh mẽ kết hợp cùng RAM 8GB và hệ thống tản nhiệt cải tiến, giúp bạn chiến mượt mà các tựa game nặng mà vẫn duy trì hiệu năng ổn định.\n* Màn hình Super Retina XDR 6.1 inch sắc nét cùng thời lượng pin tốt cho các trận game liền mạch.\n\nĐể tối ưu trải nghiệm chơi game và bảo vệ máy, mình gợi ý bạn nên dùng kèm phụ kiện: **Củ sạc nhanh Apple USB-C 30W** và **Ốp lưng MagSafe hỗ trợ nút Camera Control**."
+    },
+    {
+      "id": "QA-18",
+      "nhom_nhu_cau": "Chơi game hiệu năng cao",
+      "cau_hoi": "Mình muốn trải nghiệm game hỗ trợ Ray Tracing trên chip A17 Pro, tài chính tối đa 28 triệu.",
+      "expected_ids": [
+        "ip15pro-128",
+        "ip15pro-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip15pro-128",
+        "ip15pro-256",
+        "ip15pm-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.24,
+      "success": true,
+      "answer": "Chào bạn, với nhu cầu trải nghiệm game hỗ trợ Ray Tracing trên chip Apple A17 Pro và mức tài chính tối đa 28 triệu, mẫu máy hoàn hảo dành cho bạn là **iPhone 15 Pro 256GB** có giá **27.990.000 VNĐ**. \n\nĐiểm mạnh của máy là sở hữu con chip Apple A17 Pro mạnh mẽ với GPU 6 nhân hỗ trợ Ray Tracing cực đỉnh, kết hợp màn hình 120Hz mượt mà và dung lượng 256GB thoải mái lưu trữ các tựa game nặng.\n\nĐể tối ưu trải nghiệm, mình gợi ý bạn nên kèm theo 2 phụ kiện chính hãng sau:\n* **Củ sạc nhanh Apple USB-C 20W**\n* **Ốp lưng trong suốt MagSafe iPhone 15 Pro**\n\nBạn có muốn chốt đơn chiếc máy này luôn không ạ?"
+    },
+    {
+      "id": "QA-19",
+      "nhom_nhu_cau": "Chơi game hiệu năng cao",
+      "cau_hoi": "Tìm iPhone chiến game chuyên nghiệp màn hình lớn 6.9 inch 120Hz, chip A18 Pro mạnh nhất.",
+      "expected_ids": [
+        "ip16pm-256",
+        "ip16pm-512"
+      ],
+      "retrieved_top3_ids": [
+        "ip16pm-256",
+        "ip16pm-512",
+        "ip16pro-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.19,
+      "success": true,
+      "answer": "Chào bạn, để chiến game chuyên nghiệp với màn hình lớn 6.9 inch 120Hz mượt mà cùng chip Apple A18 Pro mạnh mẽ nhất, kho hàng bên mình có sẵn 2 lựa chọn xuất sắc sau:\n\n1. **iPhone 16 Pro Max 256GB** – Giá: **33.990.000 VNĐ**\n2. **iPhone 16 Pro Max 512GB** – Giá: **39.990.000 VNĐ** *(Dung lượng lớn thoải mái lưu trữ game nặng)*\n\nCả hai máy đều sở hữu màn hình 6.9 inch Super Retina XDR OLED viền siêu mỏng, tần số quét 120Hz ProMotion và hiệu năng đỉnh cao từ chip A18 Pro (3nm), đáp ứng hoàn hảo mọi tựa game đồ họa cao.\n\nĐể trải nghiệm chiến game trọn vẹn và bảo vệ máy tốt nhất, bạn nên kết hợp thêm **Củ sạc nhanh Apple USB-C 30W** và **Ốp lưng Silicon MagSafe** nhé! Bạn chọn phiên bản dung lượng nào để mình lên đơn ạ?"
+    },
+    {
+      "id": "QA-20",
+      "nhom_nhu_cau": "Chơi game hiệu năng cao",
+      "cau_hoi": "Ngân sách dưới 25 triệu, mình muốn chọn máy chơi game tốt, phân vân giữa iPhone 16 256GB và iPhone 15 Pro 128GB.",
+      "expected_ids": [
+        "ip16-256",
+        "ip15pro-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip15pro-128",
+        "ip15pro-256",
+        "ip16-128"
+      ],
+      "precision_at_3": 50.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.39,
+      "success": true,
+      "answer": "Với ngân sách dưới 25 triệu và tiêu chí chơi game tốt, bạn có hai lựa chọn rất đáng cân nhắc từ kho hàng chính hãng:\n\n1. **iPhone 16 256GB** – Giá: **24.990.000 VNĐ**\n   * **Điểm mạnh:** Trang bị chip Apple A18 (3nm) mới mẻ, RAM 8GB và tản nhiệt cải tiến giúp máy xử lý mượt mà các tựa game nặng. Phiên bản này còn có dung lượng 256GB thoải mái lưu trữ game và sở hữu nút Camera Control tiện lợi.\n   * **Phụ kiện gợi ý:** Củ sạc nhanh Apple USB-C 30W và Ốp lưng Silicon MagSafe iPhone 16.\n\n2. **iPhone 15 Pro 128GB** – Giá: **24.990.000 VNĐ**\n   * **Điểm mạnh:** Sở hữu chip Apple A17 Pro (3nm) cực mạnh mẽ, hỗ trợ Ray Tracing giúp đồ họa game chân thực, cùng màn hình 120Hz ProMotion siêu mượt cho trải nghiệm vuốt chạm và chiến game cực đỉnh.\n   * **Phụ kiện gợi ý:** Củ sạc nhanh Apple USB-C 20W và Ốp lưng vải tinh dệt MagSafe iPhone 15 Pro.\n\n*Gợi ý:* Nếu bạn ưu tiên **màn hình 120Hz mượt mà và đồ họa Ray Tracing**, hãy chọn **iPhone 15 Pro 128GB**. Nếu bạn cần **dung lượng lưu trữ lớn hơn (256GB) và chip đời mới** với tản nhiệt tốt hơn cho game, **iPhone 16 256GB** sẽ là lựa chọn tuyệt vời!"
+    },
+    {
+      "id": "QA-21",
+      "nhom_nhu_cau": "Chơi game hiệu năng cao",
+      "cau_hoi": "Cửa hàng có mẫu iPhone nào màn hình 120Hz giá rẻ nhất không?",
+      "expected_ids": [
+        "ip14pro-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip12-64",
+        "ip12-128",
+        "ip13-128"
+      ],
+      "precision_at_3": 0.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.87,
+      "success": true,
+      "answer": "Chào bạn, mẫu iPhone chính hãng có màn hình 120Hz hiện có tại cửa hàng là:\n\n* **iPhone 16 Pro 128GB** | Giá: **27.990.000 VNĐ**\n* **Điểm mạnh:** Sở hữu màn hình 6.3 inch Super Retina XDR OLED với tần số quét 120Hz ProMotion siêu mượt, chip Apple A18 Pro mạnh mẽ, hệ thống camera đỉnh cao (Chính 48MP, Góc siêu rộng 48MP, Tele zoom quang 5x) và cổng USB-C tiện lợi.\n\nĐể bảo vệ và tối ưu trải nghiệm, bạn có thể cân nhắc thêm phụ kiện tương thích: **Củ sạc nhanh Apple USB-C 30W** và **Ốp lưng Silicon MagSafe iPhone 16 Pro**. \n\nBạn có muốn chốt đơn mẫu này luôn không ạ?"
+    },
+    {
+      "id": "QA-22",
+      "nhom_nhu_cau": "Chơi game hiệu năng cao",
+      "cau_hoi": "Mình hay cày game liên tục nhiều tiếng nên cần máy có tản nhiệt cải tiến và RAM 8GB, tầm giá 22 đến 25 triệu.",
+      "expected_ids": [
+        "ip16-128",
+        "ip16-256",
+        "ip16plus-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip16-256",
+        "ip15plus-128",
+        "ip16-128"
+      ],
+      "precision_at_3": 66.67,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.89,
+      "success": true,
+      "answer": "Chào bạn, với nhu cầu cày game liên tục, cần chip tản nhiệt cải tiến và RAM 8GB trong tầm giá từ 22 đến 25 triệu, sản phẩm phù hợp nhất dành cho bạn là:\n\n* **iPhone 16 256GB** \n* **Giá bán:** 24.990.000 VNĐ\n* **Điểm mạnh:** Máy sở hữu con chip Apple A18 (3nm) mạnh mẽ, RAM 8GB cùng thiết kế tản nhiệt cải tiến giúp chơi game ổn định nhiều tiếng liền. Ngoài ra, máy còn có màn hình 6.1 inch sắc nét, nút Camera Control tiện lợi và hỗ trợ Apple Intelligence.\n\nĐể tối ưu trải nghiệm sử dụng, bạn có thể cân nhắc thêm các phụ kiện tương thích như: **Củ sạc nhanh Apple USB-C 30W** và **Ốp lưng Silicon MagSafe iPhone 16**."
+    },
+    {
+      "id": "QA-23",
+      "nhom_nhu_cau": "Chơi game hiệu năng cao",
+      "cau_hoi": "Mình thích cầm máy vừa tay khoảng 6.3 inch, chip A18 Pro, màn 120Hz để leo rank Liên Quân, Tốc Chiến.",
+      "expected_ids": [
+        "ip16pro-128",
+        "ip16pro-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip16pro-256",
+        "ip16-256",
+        "ip16pro-128"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.29,
+      "success": true,
+      "answer": "Chào bạn, với nhu cầu thích máy vừa tay khoảng 6.3 inch, sở hữu chip Apple A18 Pro mạnh mẽ và màn hình 120Hz mượt mà để chơi game như Liên Quân, Tốc Chiến, mẫu **iPhone 16 Pro 128GB** hoặc **iPhone 16 Pro 256GB** là sự lựa chọn hoàn hảo dành cho bạn:\n\n* **iPhone 16 Pro 128GB** – Giá: **27.990.000 VNĐ**\n* **iPhone 16 Pro 256GB** – Giá: **30.990.000 VNĐ**\n\nCả hai phiên bản đều sở hữu màn hình 6.3 inch viền siêu mỏng với tần số quét 120Hz ProMotion giúp thao tác vuốt chạm cực kỳ mượt mà, kết hợp chip A18 Pro và khung tản nhiệt cải tiến giúp bạn chiến game ổn định, không lo giật lag.\n\nĐể bảo vệ và tối ưu trải nghiệm, bạn có thể chọn mua kèm **Củ sạc nhanh Apple USB-C 30W** và **Kính cường lực viền siêu mỏng 6.3 inch**. Bạn muốn chốt phiên bản dung lượng 128GB hay 256GB ạ?"
+    },
+    {
+      "id": "QA-24",
+      "nhom_nhu_cau": "Chơi game hiệu năng cao",
+      "cau_hoi": "Tầm giá 29–30 triệu nên lấy iPhone 15 Pro Max 256GB hay iPhone 16 Pro 256GB để chơi game?",
+      "expected_ids": [
+        "ip15pm-256",
+        "ip16pro-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip16pro-256",
+        "ip16-256",
+        "ip14pm-256"
+      ],
+      "precision_at_3": 50.0,
+      "faithful": false,
+      "faithfulness_note": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 57.787418822s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '57s'}]}}",
+      "latency_sec": 0.08,
+      "success": false,
+      "answer": "ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 57.787418822s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '57s'}]}}"
+    },
+    {
+      "id": "QA-25",
+      "nhom_nhu_cau": "Chơi game hiệu năng cao",
+      "cau_hoi": "Shop báo giá giúp mình iPhone 16 128GB, máy này dùng chip gì và chơi game nặng ổn không?",
+      "expected_ids": [
+        "ip16-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip16-128",
+        "ip16pro-128",
+        "ip16-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": false,
+      "faithfulness_note": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 55.18945369s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '55s'}]}}",
+      "latency_sec": 0.14,
+      "success": false,
+      "answer": "ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 55.18945369s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '55s'}]}}"
+    },
+    {
+      "id": "QA-26",
+      "nhom_nhu_cau": "Chơi game hiệu năng cao",
+      "cau_hoi": "Mình cần máy khung Titan nhẹ tay để cầm chơi game lâu không mỏi, màn 120Hz, giá dưới 28 triệu.",
+      "expected_ids": [
+        "ip15pro-128",
+        "ip15pro-256",
+        "ip16pro-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip15pro-128",
+        "ip15pro-256",
+        "ip15pm-256"
+      ],
+      "precision_at_3": 66.67,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.19,
+      "success": true,
+      "answer": "Chào bạn, với nhu cầu máy khung Titan nhẹ tay để chơi game lâu không mỏi, màn hình 120Hz mượt mà và mức giá dưới 28 triệu, mình xin gợi ý 2 mẫu máy rất phù hợp trong kho hàng:\n\n1. **iPhone 15 Pro 128GB** – Giá: **24.990.000 VNĐ**\n   * **Điểm mạnh:** Thiết kế khung titan siêu nhẹ, màn hình 6.1 inch 120Hz ProMotion hiển thị cực mượt và chip Apple A17 Pro hỗ trợ Ray Tracing cực đỉnh cho việc chiến game.\n   * **Phụ kiện gợi ý:** Củ sạc nhanh Apple USB-C 20W và Ốp lưng vải tinh dệt MagSafe iPhone 15 Pro.\n\n2. **iPhone 15 Pro 256GB** – Giá: **27.990.000 VNĐ**\n   * **Điểm mạnh:** Vẫn sở hữu thiết kế khung titan nhẹ tay, màn hình 120Hz và chip A17 Pro mạnh mẽ, nhưng có dung lượng bộ nhớ lớn hơn (256GB) giúp bạn thoải mái tải và lưu trữ nhiều tựa game nặng.\n   * **Phụ kiện gợi ý:** Củ sạc nhanh Apple USB-C 20W và Ốp lưng trong suốt MagSafe iPhone 15 Pro.\n\nBạn thấy ưng ý với phiên bản dung lượng nào hơn ạ?"
+    },
+    {
+      "id": "QA-27",
+      "nhom_nhu_cau": "Chơi game hiệu năng cao",
+      "cau_hoi": "Có chiếc iPhone Pro Max nào giá khoảng 25.5 triệu chơi game mượt 120Hz không?",
+      "expected_ids": [
+        "ip14pm-256",
+        "ip14pm-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip14pm-256",
+        "ip16pm-256",
+        "ip15pm-256"
+      ],
+      "precision_at_3": 50.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.98,
+      "success": true,
+      "answer": "Chào bạn, với tầm giá khoảng 25.5 triệu và nhu cầu chơi game mượt mà với màn hình 120Hz, chiếc iPhone phù hợp nhất trong kho hàng là:\n\n* **iPhone 14 Pro Max 256GB** | Giá: **25.490.000 VNĐ**\n  * **Điểm mạnh:** Sở hữu màn hình lớn 6.7 inch Super Retina XDR OLED với tần số quét 120Hz ProMotion siêu mượt, kết hợp chip Apple A16 Bionic mạnh mẽ giúp chiến game cực tốt và không gian hiển thị rộng rãi.\n\nĐể trải nghiệm tốt nhất, bạn có thể cân nhắc thêm phụ kiện tương thích như: **Củ sạc nhanh Apple USB-C 20W** và **Gói bảo hành AppleCare+**."
+    },
+    {
+      "id": "QA-28",
+      "nhom_nhu_cau": "Chơi game hiệu năng cao",
+      "cau_hoi": "Mình muốn mua máy bộ nhớ 512GB để tải nhiều game nặng như Genshin, Honkai Star Rail, cửa hàng có sẵn mẫu nào?",
+      "expected_ids": [
+        "ip15pm-512",
+        "ip16pm-512"
+      ],
+      "retrieved_top3_ids": [
+        "ip16pm-512",
+        "ip15pm-512",
+        "ip16-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.18,
+      "success": true,
+      "answer": "Chào bạn, để chơi các tựa game nặng như Genshin Impact hay Honkai: Star Rail với bộ nhớ 512GB thoải mái lưu trữ, cửa hàng hiện có sẵn 2 mẫu máy chính hãng rất phù hợp:\n\n1. **iPhone 16 Pro Max 512GB** – Giá: **39.990.000 VNĐ**\n   * **Điểm mạnh:** Trang bị chip Apple A18 Pro cực kỳ mạnh mẽ, màn hình lớn 6.9 inch 120Hz mượt mà và tản nhiệt tốt, giúp chiến game nặng đỉnh cao không giật lag.\n   * **Phụ kiện gợi ý:** Củ sạc nhanh Apple USB-C 30W và Gói bảo hành AppleCare+.\n\n2. **iPhone 15 Pro Max 512GB** – Giá: **34.990.000 VNĐ**\n   * **Điểm mạnh:** Chip Apple A17 Pro mạnh mẽ, màn hình 6.7 inch 120Hz ProMotion hiển thị sắc nét, đáp ứng mượt mà mọi tựa game đồ họa cao.\n   * **Phụ kiện gợi ý:** Củ sạc nhanh Apple USB-C 20W và Gói bảo hành AppleCare+.\n\nBạn ưng ý mẫu nào trong hai siêu phẩm này để mình hỗ trợ thêm nhé?"
+    },
+    {
+      "id": "QA-29",
+      "nhom_nhu_cau": "Chơi game hiệu năng cao",
+      "cau_hoi": "iPhone 14 Pro 256GB giá bao nhiêu, chip A16 Bionic bây giờ còn chiến game 120Hz mượt không?",
+      "expected_ids": [
+        "ip14pro-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip14pro-256",
+        "ip14pm-256",
+        "ip16pro-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.98,
+      "success": true,
+      "answer": "Chào bạn, **iPhone 14 Pro 256GB** hiện có giá bán là **22.990.000 VNĐ**.\n\nTrang bị chip **Apple A16 Bionic (4nm)** kết hợp màn hình **120Hz ProMotion**, máy hoàn toàn chiến mượt các tựa game hiện nay với thao tác vuốt chạm cực kỳ nhạy bén và hiển thị mượt mà. \n\nĐể trải nghiệm chơi game tốt hơn và bảo vệ máy, bạn có thể cân nhắc thêm các phụ kiện tương thích như: **Củ sạc nhanh Apple USB-C 20W** và **Ốp lưng trong suốt MagSafe iPhone 14 Pro**. \n\nBạn có cần mình hỗ trợ thêm thông tin gì về sản phẩm này không ạ?"
+    },
+    {
+      "id": "QA-30",
+      "nhom_nhu_cau": "Chơi game hiệu năng cao",
+      "cau_hoi": "Tư vấn cho mình máy màn hình 6.7 inch chơi game tốt, vừa có pin trâu vừa dùng chip A18 dưới 28 triệu.",
+      "expected_ids": [
+        "ip16plus-128",
+        "ip16plus-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip16plus-256",
+        "ip16plus-128",
+        "ip16-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.39,
+      "success": true,
+      "answer": "Chào bạn, với nhu cầu màn hình lớn 6.7 inch, pin trâu, chip Apple A18 mạnh mẽ để chơi game và mức giá dưới 28 triệu đồng, mẫu máy phù hợp nhất trong kho hàng của chúng tôi là:\n\n* **iPhone 16 Plus 128GB** có giá **24.990.000 VNĐ**.\n* Hoặc nếu bạn cần không gian lưu trữ rộng rãi hơn, **iPhone 16 Plus 256GB** có giá **27.990.000 VNĐ** (vừa vặn dưới ngân sách 28 triệu).\n\n**Điểm mạnh phù hợp với nhu cầu:**\n* Màn hình lớn 6.7 inch Super Retina XDR OLED hiển thị sắc nét, không gian thao tác game cực kỳ thoải mái.\n* Trang bị chip Apple A18 (3nm) tiên tiến kết hợp RAM 8GB, chiến game mượt mà và hỗ trợ tản nhiệt tốt.\n* Viên pin khủng 4674 mAh (phát video tới 27 giờ) cho thời lượng sử dụng lâu dài, kết hợp sạc nhanh MagSafe 25W tiện lợi.\n* Nút Camera Control mới và camera 48MP Fusion chụp ảnh cực nét.\n\nĐể trải nghiệm trọn vẹn, mình gợi ý bạn dùng kèm các phụ kiện tương thích như: **Củ sạc nhanh Apple USB-C 30W** và **Ốp lưng MagSafe iPhone 16 Plus**. \n\nBạn muốn chốt phiên bản dung lượng 128GB hay 256GB để mình hỗ trợ giao hàng luôn nhé?"
+    },
+    {
+      "id": "QA-31",
+      "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+      "cau_hoi": "Mình chạy xe công nghệ ngoài đường cả ngày, cần iPhone màn hình lớn 6.7 inch pin trâu trên 4.300 mAh mà giá dưới 18 triệu.",
+      "expected_ids": [
+        "ip14plus-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip16plus-256",
+        "ip14plus-128",
+        "ip16plus-128"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.88,
+      "success": true,
+      "answer": "Chào bạn, với nhu cầu chạy xe công nghệ cả ngày, cần màn hình lớn 6.7 inch, pin trâu trên 4.300 mAh và giá dưới 18 triệu đồng, mẫu máy rất phù hợp với bạn trong kho là:\n\n* **iPhone 14 Plus 128GB** \n* **Giá bán:** 17.690.000 VNĐ\n\n**Điểm mạnh phù hợp nhu cầu:**\n* Màn hình lớn 6.7 inch hiển thị bản đồ rõ ràng.\n* Viên pin khủng 4325 mAh, cho phép phát video liên tục 26 giờ, đáp ứng tốt thời gian làm việc cả ngày ngoài đường.\n\n**Phụ kiện tương thích gợi ý:**\n* Củ sạc nhanh Apple USB-C 20W\n* Kính cường lực 6.7 inch"
+    },
+    {
+      "id": "QA-32",
+      "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+      "cau_hoi": "Chiếc iPhone nào có thời lượng pin trâu nhất hiện nay của Apple (phát video tới 33 giờ)?",
+      "expected_ids": [
+        "ip16pm-256",
+        "ip16pm-512"
+      ],
+      "retrieved_top3_ids": [
+        "ip16pm-256",
+        "ip16plus-128",
+        "ip15plus-128"
+      ],
+      "precision_at_3": 50.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.14,
+      "success": true,
+      "answer": "Chào bạn, chiếc iPhone có thời lượng pin trâu nhất hiện nay trong kho hàng của chúng tôi là **iPhone 16 Pro Max 256GB** với giá **33.990.000 VNĐ**. \n\nMáy sở hữu viên pin dung lượng lớn cho phép phát video liên tục lên tới 33 giờ, kết hợp cùng chip Apple A18 Pro tiết kiệm điện và màn hình OLED 6.9 inch siêu mượt. \n\nĐể bảo vệ và tối ưu trải nghiệm, bạn có thể cân nhắc chọn thêm phụ kiện tương thích như **Củ sạc nhanh Apple USB-C 30W** và **Ốp lưng Silicon MagSafe iPhone 16 Pro Max**. Bạn có cần mình tư vấn kỹ hơn về mẫu máy này không?"
+    },
+    {
+      "id": "QA-33",
+      "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+      "cau_hoi": "Tầm giá 22 triệu mình muốn mua máy pin bền dùng cả ngày không cần sạc dự phòng, màn hình lớn dễ đọc tin tức.",
+      "expected_ids": [
+        "ip15plus-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip15plus-128",
+        "ip15-256",
+        "ip15pm-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.92,
+      "success": true,
+      "answer": "Chào bạn, với tầm giá 22 triệu và tiêu chí pin bền dùng cả ngày cùng màn hình lớn để đọc tin tức thoải mái, chiếc **iPhone 15 Plus 128GB** (giá **22.290.000 VNĐ**) là sự lựa chọn hoàn hảo nhất dành cho bạn. \n\nMáy sở hữu màn hình lớn 6.7 inch sắc nét và viên pin khủng dung lượng 4383 mAh, dư sức đáp ứng nhu cầu sử dụng thoải mái suốt cả ngày dài mà không cần mang theo sạc dự phòng. Ngoài ra, máy còn được trang bị chip A16 Bionic mạnh mẽ và cổng USB-C tiện lợi.\n\nĐể bảo vệ và tối ưu trải nghiệm, bạn có thể cân nhắc thêm 2 phụ kiện tương thích: **Củ sạc nhanh Apple USB-C 20W** và **Kính cường lực 6.7 inch**. \n\nBạn có cần mình hỗ trợ giữ đơn chiếc iPhone 15 Plus này luôn không ạ?"
+    },
+    {
+      "id": "QA-34",
+      "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+      "cau_hoi": "Tư vấn giúp mình các dòng iPhone Plus màn hình 6.7 inch pin khỏe từ 20 đến 25 triệu.",
+      "expected_ids": [
+        "ip14plus-256",
+        "ip15plus-128",
+        "ip16plus-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip14plus-256",
+        "ip16plus-256",
+        "ip14plus-128"
+      ],
+      "precision_at_3": 33.33,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.39,
+      "success": true,
+      "answer": "Chào bạn, với tầm giá từ 20 đến 25 triệu và yêu thích dòng iPhone Plus màn hình lớn 6.7 inch pin khỏe, mình xin gợi ý 2 mẫu máy chính hãng rất phù hợp dưới đây:\n\n1. **iPhone 15 Plus 256GB** – Giá: **25.290.000 VNĐ**\n* **Điểm mạnh:** Sở hữu màn hình 6.7 inch sắc nét tích hợp Dynamic Island hiện đại, hiệu năng mạnh mẽ từ chip Apple A16 Bionic và camera chính 48MP chụp ảnh cực nét. Dung lượng pin lớn 4383 mAh kèm cổng USB-C tiện lợi, đáp ứng hoàn hảo nhu cầu sử dụng cường độ cao.\n* **Phụ kiện gợi ý:** Củ sạc nhanh Apple USB-C 20W và Ốp lưng MagSafe iPhone 15 Plus.\n\n2. **iPhone 14 Plus 256GB** – Giá: **19.990.000 VNĐ**\n* **Điểm mạnh:** Lựa chọn tiết kiệm hơn với không gian lưu trữ thoải mái 256GB. Máy có màn hình lớn 6.7 inch, chip Apple A15 Bionic ổn định và viên pin siêu trâu 4325 mAh (sạc nhanh 20W, cổng Lightning) cho thời gian sử dụng bền bỉ cả ngày dài.\n* **Phụ kiện gợi ý:** Củ sạc nhanh Apple USB-C 20W và Đế sạc không dây MagSafe.\n\nBạn có muốn chọn một trong hai mẫu máy này không ạ?"
+    },
+    {
+      "id": "QA-35",
+      "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+      "cau_hoi": "Mình muốn mua tặng bố mẹ máy màn hình to 6.7 inch, pin khỏe để xem YouTube và gọi Zalo, ngân sách dưới 20 triệu.",
+      "expected_ids": [
+        "ip14plus-128",
+        "ip14plus-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip14plus-128",
+        "ip14plus-256",
+        "ip16plus-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.88,
+      "success": true,
+      "answer": "Chào bạn, với nhu cầu mua máy màn hình to 6.7 inch, pin khỏe để phụ huynh xem YouTube, gọi Zalo và ngân sách dưới 20 triệu, chiếc **iPhone 14 Plus 128GB** có giá **17.690.000 VNĐ** là sự lựa chọn hoàn hảo. \n\nMáy sở hữu màn hình lớn 6.7 inch hiển thị rõ nét và viên pin siêu khỏe (4325 mAh, phát video liên tục 26 giờ) giúp bố mẹ thoải mái sử dụng cả ngày dài mà không lo hết pin.\n\nĐể bảo vệ máy tốt hơn, bạn có thể trang bị thêm **Củ sạc nhanh Apple USB-C 20W** và **Kính cường lực 6.7 inch** tương thích nhé!"
+    },
+    {
+      "id": "QA-36",
+      "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+      "cau_hoi": "iPhone 16 Plus 128GB dung lượng pin bao nhiêu mAh và giá bán tại cửa hàng là bao nhiêu?",
+      "expected_ids": [
+        "ip16plus-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip16plus-128",
+        "ip16plus-256",
+        "ip16-128"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.88,
+      "success": true,
+      "answer": "Chào bạn, iPhone 16 Plus 128GB hiện có giá bán tại cửa hàng là **24.990.000 VNĐ**. \n\nMáy sở hữu viên pin dung lượng lớn **4674 mAh** (cho thời gian phát video lên đến 27 giờ), kết hợp chip Apple A18 mạnh mẽ và màn hình lớn 6.7 inch rất phù hợp cho nhu cầu sử dụng thoải mái cả ngày dài. \n\nĐể tối ưu hóa trải nghiệm, bạn có thể cân nhắc thêm phụ kiện tương thích như: **Củ sạc nhanh Apple USB-C 30W** và **Ốp lưng MagSafe iPhone 16 Plus**. \n\nBạn có cần mình hỗ trợ thêm thông tin gì không ạ?"
+    },
+    {
+      "id": "QA-37",
+      "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+      "cau_hoi": "Giữa iPhone 15 Plus 256GB và iPhone 16 Plus 128GB giá đều quanh 25 triệu thì con nào pin trâu hơn?",
+      "expected_ids": [
+        "ip15plus-256",
+        "ip16plus-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip16plus-128",
+        "ip15plus-256",
+        "ip16plus-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.08,
+      "success": true,
+      "answer": "So sánh về pin, **iPhone 16 Plus 128GB** (giá 24.990.000 VNĐ) có pin trâu hơn với dung lượng 4674 mAh (phát video tới 27 giờ) và hỗ trợ sạc MagSafe 25W nhanh hơn. Trong khi đó, **iPhone 15 Plus 256GB** (giá 25.290.000 VNĐ) có dung lượng 4383 mAh và sạc nhanh 20W. \n\nNếu bạn ưu tiên thời lượng pin lâu hơn, hiệu năng chip Apple A18 mới và nút Camera Control tiện lợi, hãy chọn iPhone 16 Plus 128GB. Ngược lại, nếu bạn cần không gian lưu trữ lớn hơn (256GB) với chip A16 Bionic thì chọn iPhone 15 Plus 256GB.\n\nĐể sử dụng tối ưu, bạn có thể cân nhắc mua kèm **Củ sạc nhanh Apple USB-C 30W** và **Ốp lưng MagSafe iPhone 16 Plus** (cho iPhone 16 Plus) hoặc **Củ sạc nhanh Apple USB-C 20W** (cho iPhone 15 Plus)."
+    },
+    {
+      "id": "QA-38",
+      "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+      "cau_hoi": "Mình hay đi công tác xa, muốn tìm máy pin trên 4.400 mAh và dùng cổng sạc USB-C cho đồng bộ dây sạc.",
+      "expected_ids": [
+        "ip15pm-256",
+        "ip15pm-512",
+        "ip16plus-128",
+        "ip16plus-256",
+        "ip16pm-256",
+        "ip16pm-512"
+      ],
+      "retrieved_top3_ids": [
+        "ip15pm-256",
+        "ip15pm-512",
+        "ip15-256"
+      ],
+      "precision_at_3": 66.67,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.39,
+      "success": true,
+      "answer": "Chào bạn, với nhu cầu đi công tác xa, cần pin lớn trên 4.400 mAh và cổng USB-C tiện lợi để đồng bộ dây sạc, kho hàng bên mình có sẵn 2 mẫu máy rất phù hợp:\n\n1. **iPhone 15 Pro Max 256GB** – Giá: **29.490.000 VNĐ**\n   * **Điểm mạnh:** Sở hữu viên pin lớn 4422 mAh, chip Apple A17 Pro mạnh mẽ và cổng USB-C. Màn hình 6.7 inch 120Hz mượt mà cùng hệ thống camera đỉnh cao (zoom quang 5x) rất thích hợp cho công việc và giải trí khi di chuyển.\n\n2. **iPhone 15 Pro Max 512GB** – Giá: **34.990.000 VNĐ**\n   * **Điểm mạnh:** Tương tự bản 256GB với pin 4422 mAh và cổng USB-C 3 truyền dữ liệu cực nhanh, phiên bản này mang lại dung lượng lưu trữ lớn 512GB cực kỳ thoải mái để lưu trữ tài liệu, video phục vụ cho những chuyến công tác dài ngày.\n\n**Phụ kiện gợi ý tương thích:** \n* Củ sạc nhanh Apple USB-C 20W\n* Ốp lưng Silicon MagSafe iPhone 15 Pro Max\n\nBạn chọn mẫu nào để mình lên đơn gửi bạn nhé?"
+    },
+    {
+      "id": "QA-39",
+      "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+      "cau_hoi": "Tầm giá 23–26 triệu có mẫu Pro Max nào pin hơn 4.300 mAh màn hình lớn không?",
+      "expected_ids": [
+        "ip14pm-128",
+        "ip14pm-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip14pm-128",
+        "ip14pm-256",
+        "ip16pm-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.98,
+      "success": true,
+      "answer": "Chào bạn, trong tầm giá từ 23 đến 26 triệu đồng, kho hàng của mình có hai lựa chọn iPhone Pro Max màn hình lớn 6.7 inch, pin 4323 mAh rất phù hợp với nhu cầu của bạn:\n\n1. **iPhone 14 Pro Max 128GB** – Giá: **23.490.000 VNĐ**\n   * **Điểm mạnh:** Màn hình lớn 6.7 inch 120Hz mượt mà, thiết kế Dynamic Island hiện đại, chip A16 Bionic mạnh mẽ và cụm 3 camera Pro 48MP chụp ảnh sắc nét.\n\n2. **iPhone 14 Pro Max 256GB** – Giá: **25.490.000 VNĐ**\n   * **Điểm mạnh:** Giống bản 128GB nhưng có dung lượng lưu trữ lớn gấp đôi (256GB), thoải mái quay video ProRes 4K và lưu trữ dữ liệu.\n\n**Gợi ý phụ kiện tương thích:** Củ sạc nhanh Apple USB-C 20W và Ốp lưng MagSafe để bảo vệ máy tốt nhất. Bạn quan tâm mẫu nào cứ nhắn mình nhé!"
+    },
+    {
+      "id": "QA-40",
+      "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+      "cau_hoi": "Báo giá cho mình iPhone 15 Plus 256GB, pin con này dùng thực tế được bao lâu?",
+      "expected_ids": [
+        "ip15plus-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip15plus-256",
+        "ip14plus-256",
+        "ip16plus-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.98,
+      "success": true,
+      "answer": "Chào bạn, iPhone 15 Plus 256GB chính hãng hiện có giá bán là **25.290.000 VNĐ**.\n\nĐiểm mạnh lớn nhất của mẫu máy này là sở hữu viên pin dung lượng lớn **4383 mAh**, kết hợp với chip Apple A16 Bionic tối ưu năng lượng rất tốt. Trong thực tế sử dụng với các tác vụ hỗn hợp hằng ngày, máy hoàn toàn có thể đáp ứng thoải mái thời lượng sử dụng dài, thậm chí sang đến ngày thứ hai với nhu cầu cơ bản.\n\nĐể tối ưu trải nghiệm, bạn có thể tham khảo thêm một số phụ kiện tương thích rất phù hợp như:\n* **Củ sạc nhanh Apple USB-C 20W**\n* **Ốp lưng MagSafe iPhone 15 Plus**\n\nBạn có cần mình hỗ trợ thêm thông tin gì về sản phẩm này không ạ?"
+    },
+    {
+      "id": "QA-41",
+      "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+      "cau_hoi": "Mình cần máy pin trâu, màn hình lớn 6.7 inch, bộ nhớ 256GB và sạc không dây MagSafe 25W đời mới.",
+      "expected_ids": [
+        "ip16plus-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip16plus-256",
+        "ip14pm-256",
+        "ip16-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": false,
+      "faithfulness_note": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 58.801553348s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '58s'}]}}",
+      "latency_sec": 0.16,
+      "success": false,
+      "answer": "ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 58.801553348s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '58s'}]}}"
+    },
+    {
+      "id": "QA-42",
+      "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+      "cau_hoi": "Tư vấn giúp mình mẫu iPhone pin bền trên 4.400 mAh, khung Titan nhẹ bền, tầm giá dưới 30 triệu.",
+      "expected_ids": [
+        "ip15pm-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip15pm-256",
+        "ip16pro-256",
+        "ip15pro-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": false,
+      "faithfulness_note": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 56.155634116s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '56s'}]}}",
+      "latency_sec": 0.18,
+      "success": false,
+      "answer": "ERROR: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 56.155634116s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '56s'}]}}"
+    },
+    {
+      "id": "QA-43",
+      "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+      "cau_hoi": "Mình thích máy màn to pin khỏe để cày phim nhưng không muốn máy quá nặng nề như dòng Pro Max, giá tầm 17–23 triệu.",
+      "expected_ids": [
+        "ip14plus-128",
+        "ip14plus-256",
+        "ip15plus-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip14pm-128",
+        "ip14plus-128",
+        "ip14plus-256"
+      ],
+      "precision_at_3": 66.67,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.04,
+      "success": true,
+      "answer": "Chào bạn, với nhu cầu màn hình lớn 6.7 inch để cày phim, pin \"trâu\" (trên 4.300 mAh) nhưng không nặng nề và có mức giá từ 17–23 triệu đồng, **iPhone 14 Plus 128GB** chính là sự lựa chọn hoàn hảo dành cho bạn. \n\n* **Tên máy:** iPhone 14 Plus 128GB\n* **Giá bán:** 17.690.000 VNĐ\n* **Điểm mạnh phù hợp:** Máy sở hữu màn hình lớn 6.7 inch sắc nét và viên pin khủng cho thời gian phát video liên tục đến 26 giờ, giúp bạn thoải mái xem phim cả ngày. Đồng thời, dòng Plus có trọng lượng nhẹ nhàng hơn đáng kể so với dòng Pro Max.\n\nĐể trải nghiệm trọn vẹn hơn, bạn có thể tham khảo thêm các phụ kiện tương thích như: **Củ sạc nhanh Apple USB-C 20W** và **Ốp lưng MagSafe iPhone 14 Plus**. \n\nBạn có muốn chốt chiếc máy này luôn không ạ?"
+    },
+    {
+      "id": "QA-44",
+      "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+      "cau_hoi": "iPhone 14 Plus 128GB và iPhone 15 128GB chênh nhau khoảng 2 triệu, nếu ưu tiên pin trâu thì nên lấy con nào?",
+      "expected_ids": [
+        "ip14plus-128",
+        "ip15-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip14plus-128",
+        "ip15plus-128",
+        "ip14plus-256"
+      ],
+      "precision_at_3": 50.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.81,
+      "success": true,
+      "answer": "Nếu bạn ưu tiên pin trâu thì nên chọn **iPhone 14 Plus 128GB** với giá **17.690.000 VNĐ**. \n\nModel này sở hữu viên pin dung lượng lớn 4325 mAh (cho thời gian phát video liên tục đến 26 giờ) kết hợp màn hình lớn 6.7 inch, đáp ứng cực tốt nhu cầu sử dụng thoải mái cả ngày dài.\n\nĐể bảo vệ máy và tối ưu trải nghiệm, bạn có thể cân nhắc thêm phụ kiện tương thích như:\n* Củ sạc nhanh Apple USB-C 20W\n* Kính cường lực 6.7 inch"
+    },
+    {
+      "id": "QA-45",
+      "nhom_nhu_cau": "Thời lượng pin bền bỉ",
+      "cau_hoi": "Shop có iPhone 16 Pro Max 512GB không, dung lượng pin của máy này là bao nhiêu?",
+      "expected_ids": [
+        "ip16pm-512"
+      ],
+      "retrieved_top3_ids": [
+        "ip16pm-512",
+        "ip15pm-512",
+        "ip16pm-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.78,
+      "success": true,
+      "answer": "Dạ, shop có sẵn **iPhone 16 Pro Max 512GB** chính hãng với giá **39.990.000 VNĐ**. \n\nDung lượng pin của máy là **4685 mAh**, hỗ trợ sạc nhanh MagSafe 25W và cổng USB-C 3 giúp bạn sử dụng thoải mái cả ngày dài. \n\nĐể tối ưu trải nghiệm, bạn có thể tham khảo thêm phụ kiện tương thích như **Củ sạc nhanh Apple USB-C 30W**, **Bộ sạc MagSafe 25W** hoặc **Gói bảo hành AppleCare+** nhé ạ!"
+    },
+    {
+      "id": "QA-46",
+      "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+      "cau_hoi": "Mình là sinh viên ngân sách chỉ có khoảng 10 triệu quay đầu, cửa hàng có mẫu iPhone nào rẻ nhất không?",
+      "expected_ids": [
+        "ipse3-64",
+        "ip12-64"
+      ],
+      "retrieved_top3_ids": [
+        "ipse3-128",
+        "ip12-64",
+        "ip12-128"
+      ],
+      "precision_at_3": 50.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.29,
+      "success": true,
+      "answer": "Chào bạn, với ngân sách 10 triệu quay đầu, cửa hàng hiện có mẫu iPhone chính hãng phù hợp và có giá rẻ nhất là **iPhone SE 3 (2022) 64GB** với giá **9.490.000 VNĐ**. \n\nĐiểm mạnh của máy là sở hữu con chip Apple A15 Bionic mạnh mẽ, thiết kế nhỏ gọn quen thuộc với nút Home Touch ID tiện lợi và hỗ trợ quay video 4K sắc nét, rất thích hợp cho nhu cầu học tập và sử dụng lâu dài của sinh viên.\n\nĐể bảo vệ và tối ưu trải nghiệm, bạn có thể cân nhắc thêm phụ kiện tương thích như **Củ sạc nhanh Apple USB-C 20W** và **Ốp lưng silicon chống sốc iPhone SE**. \n\nNgoài ra, nếu bạn thích màn hình lớn hơn một chút, chúng ta cũng có **iPhone 12 64GB** với giá **9.990.000 VNĐ** (sát mốc 10 triệu) mang lại trải nghiệm màn hình OLED sắc nét. Bạn muốn tham khảo mẫu nào hơn ạ?"
+    },
+    {
+      "id": "QA-47",
+      "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+      "cau_hoi": "Mình thích điện thoại siêu nhỏ gọn cầm một tay dễ dàng, có nút Home Touch ID truyền thống, giá dưới 11 triệu.",
+      "expected_ids": [
+        "ipse3-64",
+        "ipse3-128"
+      ],
+      "retrieved_top3_ids": [
+        "ipse3-64",
+        "ipse3-128",
+        "ip16-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.99,
+      "success": true,
+      "answer": "Chào bạn, với nhu cầu thích máy siêu nhỏ gọn cầm một tay, có nút Home Touch ID truyền thống và mức giá dưới 11 triệu đồng, dòng **iPhone SE 3 (2022)** chính là sự lựa chọn hoàn hảo dành cho bạn. \n\nHiện tại, kho hàng đang có sẵn 2 phiên bản phù hợp với tiêu chí của bạn:\n\n*   **iPhone SE 3 (2022) 64GB** – Giá: **9.490.000 VNĐ**. Máy sở hữu màn hình nhỏ gọn 4.7 inch, thiết kế truyền thống với nút Home Touch ID quen thuộc và hiệu năng mạnh mẽ từ chip Apple A15 Bionic.\n*   **iPhone SE 3 (2022) 128GB** – Giá: **10.990.000 VNĐ**. Vẫn giữ nguyên thiết kế nhỏ gọn và chip A15 Bionic nhưng nâng cấp không gian lưu trữ thoải mái hơn.\n\nĐể sử dụng trọn vẹn và bảo vệ máy tốt nhất, mình gợi ý bạn nên trang bị thêm phụ kiện tương thích như: **Củ sạc nhanh Apple USB-C 20W** và **Kính cường lực iPhone SE 3**. \n\nBạn có muốn chốt một trong hai phiên bản này không ạ?"
+    },
+    {
+      "id": "QA-48",
+      "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+      "cau_hoi": "Tầm giá 13 đến 14 triệu muốn mua chiếc iPhone quốc dân bền đẹp, pin ổn, camera quay xóa phông tốt.",
+      "expected_ids": [
+        "ip13-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip13-128",
+        "ip14-256",
+        "ip12-64"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.97,
+      "success": true,
+      "answer": "Chào bạn, với tầm giá từ 13 đến 14 triệu đồng, chiếc iPhone chính hãng cực kỳ phù hợp với nhu cầu của bạn là:\n\n**iPhone 13 128GB** \n* **Giá bán:** 13.290.000 VNĐ\n* **Điểm mạnh phù hợp:** Sở hữu thiết kế bền đẹp, chip Apple A15 Bionic mạnh mẽ ổn định lâu dài, viên pin 3240 mAh đáp ứng tốt nhu cầu cả ngày. Đặc biệt, cụm camera kép hỗ trợ **Cinematic Mode (quay phim xóa phông)** cực kỳ chuyên nghiệp và bắt mắt.\n\nĐể bảo vệ và tối ưu trải nghiệm cho máy, bạn nên cân nhắc thêm 1–2 phụ kiện tương thích:\n* Củ sạc nhanh Apple USB-C 20W\n* Ốp lưng MagSafe iPhone 13\n\nBạn có muốn chốt đơn chiếc iPhone 13 này không ạ?"
+    },
+    {
+      "id": "QA-49",
+      "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+      "cau_hoi": "Ngân sách dưới 12 triệu nhưng mình muốn màn hình OLED tai thỏ hiện đại và bộ nhớ 128GB cho thoải mái.",
+      "expected_ids": [
+        "ip12-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip12-64",
+        "ip12-128",
+        "ip14-128"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.88,
+      "success": true,
+      "answer": "Chào bạn, với ngân sách dưới 12 triệu và nhu cầu bộ nhớ 128GB thoải mái, chiếc **iPhone 12 128GB** giá **11.490.000 VNĐ** là sự lựa chọn hoàn hảo dành cho bạn. \n\nMáy sở hữu màn hình 6.1 inch Super Retina XDR OLED sắc nét, thiết kế tai thỏ hiện đại và hiệu năng mượt mà từ chip Apple A14 Bionic. \n\nĐể sử dụng trọn vẹn hơn, bạn có thể tham khảo thêm các phụ kiện tương thích như: **Củ sạc nhanh Apple USB-C 20W** và **Ốp lưng trong suốt MagSafe iPhone 12**. Bạn có cần mình hỗ trợ thêm thông tin gì không ạ?"
+    },
+    {
+      "id": "QA-50",
+      "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+      "cau_hoi": "Mình cần mua máy lưu trữ 256GB mà chi phí tiết kiệm dưới 16 triệu đồng thì chọn mẫu nào hợp lý?",
+      "expected_ids": [
+        "ip13-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip16-256",
+        "ip14-256",
+        "ip13-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.08,
+      "success": true,
+      "answer": "Chào bạn, với nhu cầu dung lượng 256GB và mức ngân sách tiết kiệm dưới 16 triệu đồng, mẫu máy phù hợp nhất trong kho hàng hiện tại là:\n\n* **iPhone 13 256GB** \n* **Giá bán:** 15.490.000 VNĐ\n\n**Điểm mạnh phù hợp với nhu cầu:** Máy sở hữu bộ nhớ lớn 256GB thoải mái lưu trữ dữ liệu, màn hình 6.1 inch sắc nét, hiệu năng ổn định từ chip Apple A15 Bionic cùng cụm camera kép chụp ảnh đẹp và quay phim chế độ điện ảnh (Cinematic Mode).\n\n**Phụ kiện gợi ý tương thích:** \n* Củ sạc nhanh Apple USB-C 20W\n* Sạc dự phòng MagSafe 5000mAh\n\nBạn có muốn chốt đơn chiếc iPhone 13 này luôn không ạ?"
+    },
+    {
+      "id": "QA-51",
+      "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+      "cau_hoi": "So sánh giúp mình iPhone 13 128GB và iPhone 14 128GB, bỏ thêm hơn 2 triệu lấy iPhone 14 có đáng không?",
+      "expected_ids": [
+        "ip13-128",
+        "ip14-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip14-128",
+        "ip13-128",
+        "ip14pro-128"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.29,
+      "success": true,
+      "answer": "Chào bạn, rất vui được hỗ trợ bạn! \n\nSo sánh giữa **iPhone 13 128GB** (13.290.000 VNĐ) và **iPhone 14 128GB** (15.790.000 VNĐ), mức chênh lệch khoảng 2,5 triệu đồng hoàn toàn xứng đáng với những nâng cấp sau trên iPhone 14:\n* **Hiệu năng & RAM:** iPhone 14 sở hữu chip Apple A15 Bionic với GPU 5 nhân mạnh mẽ hơn và dung lượng RAM lớn hơn (6GB so với RAM của iPhone 13), giúp máy đa nhiệm mượt mà và bền bỉ hơn theo thời gian.\n* **Camera:** Được trang bị Photonic Engine giúp chụp thiếu sáng tốt hơn đáng kể và chế độ quay phim Action Mode chống rung cực tốt.\n\nNếu bạn cần một thiết bị chụp ảnh thiếu sáng xuất sắc hơn, đa nhiệm tốt và dùng lâu dài ổn định hơn thì việc bỏ thêm hơn 2 triệu để lấy iPhone 14 là rất đáng tiền.\n\nĐể tối ưu trải nghiệm, bạn có thể cân nhắc thêm phụ kiện tương thích như: **Củ sạc nhanh Apple USB-C 20W** và **Ốp lưng Silicon MagSafe**. Bạn chọn mẫu nào cứ báo mình nhé!"
+    },
+    {
+      "id": "QA-52",
+      "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+      "cau_hoi": "Tài chính dưới 18 triệu, mình muốn mua iPhone bản 256GB đời càng mới càng tốt, kích thước gọn 6.1 inch.",
+      "expected_ids": [
+        "ip14-256",
+        "ip13-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip16-256",
+        "ip14-256",
+        "ip13-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.88,
+      "success": true,
+      "answer": "Với tài chính dưới 18 triệu và yêu cầu bản 256GB, màn hình gọn 6.1 inch đời mới nhất, **iPhone 14 256GB** là sự lựa chọn hoàn hảo dành cho bạn!\n\n* **Giá bán:** 17.990.000 VNĐ.\n* **Điểm mạnh phù hợp:** Sở hữu màn hình 6.1 inch gọn gàng, bộ nhớ lớn 256GB thoải mái lưu trữ, hiệu năng mạnh mẽ từ chip Apple A15 Bionic cùng camera chụp thiếu sáng xuất sắc với Photonic Engine.\n\nĐể trải nghiệm tốt hơn, bạn có thể tham khảo thêm phụ kiện tương thích: **Củ sạc nhanh Apple USB-C 20W** và **Ốp lưng trong suốt MagSafe iPhone 14**. Bạn có muốn chốt đơn luôn không ạ?"
+    },
+    {
+      "id": "QA-53",
+      "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+      "cau_hoi": "Mình muốn trải nghiệm Dynamic Island và cổng sạc USB-C với mức giá tiết kiệm nhất dưới 20 triệu.",
+      "expected_ids": [
+        "ip15-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip15-128",
+        "ip15-256",
+        "ip14pro-128"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.93,
+      "success": true,
+      "answer": "Chào bạn! Với yêu cầu muốn trải nghiệm Dynamic Island, cổng sạc USB-C và mức giá tiết kiệm nhất dưới 20 triệu, mẫu **iPhone 15 128GB** chính hãng là sự lựa chọn hoàn hảo dành cho bạn.\n\n* **Giá bán:** 19.490.000 VNĐ\n* **Điểm mạnh phù hợp:** Máy sở hữu thiết kế Dynamic Island hiện đại, chuyển sang dùng cổng USB-C tiện lợi, màn hình sắc nét 2000 nits và hiệu năng mạnh mẽ từ chip A16 Bionic cùng camera 48MP chụp ảnh cực đẹp.\n\nĐể bảo vệ và tối ưu trải nghiệm, mình gợi ý bạn nên dùng kèm **Củ sạc nhanh Apple USB-C 20W** và **Ốp lưng trong suốt MagSafe iPhone 15**. \n\nBạn có cần mình hỗ trợ thêm thông tin gì không ạ?"
+    },
+    {
+      "id": "QA-54",
+      "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+      "cau_hoi": "Cửa hàng có iPhone 12 64GB không, giá hiện tại bao nhiêu và có hỗ trợ sạc MagSafe không?",
+      "expected_ids": [
+        "ip12-64"
+      ],
+      "retrieved_top3_ids": [
+        "ip12-64",
+        "ip12-128",
+        "ip13-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.83,
+      "success": true,
+      "answer": "Dạ, bên em có sẵn **iPhone 12 64GB** chính hãng anh nhé! \n\n* **Giá bán:** 9.990.000 VNĐ.\n* **Hỗ trợ MagSafe:** Máy có hỗ trợ sạc không dây MagSafe 15W rất tiện lợi ạ.\n\nĐể sử dụng tối ưu, em gợi ý thêm cho anh **Củ sạc nhanh Apple USB-C 20W** và **Ốp lưng trong suốt MagSafe iPhone 12**. Anh có cần em lên đơn luôn không ạ?"
+    },
+    {
+      "id": "QA-55",
+      "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+      "cau_hoi": "Tư vấn cho mình các mẫu iPhone giá từ 15 đến 18 triệu đồng tại cửa hàng.",
+      "expected_ids": [
+        "ip13-256",
+        "ip14-128",
+        "ip14plus-128",
+        "ip14-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip16-256",
+        "ip15-256",
+        "ip15-128"
+      ],
+      "precision_at_3": 0.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.98,
+      "success": true,
+      "answer": "Rất tiếc, hiện tại cửa hàng không có mẫu iPhone nào nằm trong khoảng giá từ 15 đến 18 triệu đồng. Mức giá thấp nhất cho các dòng sản phẩm chính hãng Apple tại kho của chúng tôi hiện bắt đầu từ **19.490.000 VNĐ** với mẫu **iPhone 15 128GB**. \n\nNếu bạn có thể nâng nhẹ ngân sách, đây là một lựa chọn rất đáng cân nhắc với màn hình Dynamic Island sắc nét, chip A16 Bionic mạnh mẽ và camera chính 48MP chụp ảnh cực đẹp. \n\nĐể bảo vệ máy tốt nhất, bạn có thể kết hợp thêm phụ kiện như *Củ sạc nhanh Apple USB-C 20W* và *Ốp lưng trong suốt MagSafe iPhone 15*. Bạn có muốn tham khảo thêm về sản phẩm này không?"
+    },
+    {
+      "id": "QA-56",
+      "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+      "cau_hoi": "Mình thích màu Hồng nhạt nữ tính, dùng cổng USB-C, dung lượng 256GB để chụp ảnh sống ảo, giá tầm 22–23 triệu.",
+      "expected_ids": [
+        "ip15-256",
+        "ip15plus-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip15-256",
+        "ip14-256",
+        "ip14pm-256"
+      ],
+      "precision_at_3": 50.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.29,
+      "success": true,
+      "answer": "Chào bạn, dựa trên yêu cầu của bạn về một chiếc máy 256GB, dùng cổng USB-C, chụp ảnh sống ảo và mức giá tầm 22–23 triệu, sản phẩm phù hợp nhất trong kho hàng chính hãng của bên mình là:\n\n* **iPhone 15 256GB** \n* **Giá bán:** 22.490.000 VNĐ\n\n**Điểm mạnh phù hợp với nhu cầu của bạn:**\n* Máy sở hữu camera chính 48MP với khả năng zoom 2x sắc nét và tính năng chụp chân dung thế hệ mới, cực kỳ thích hợp để bạn chụp ảnh sống ảo.\n* Được trang bị cổng sạc USB-C hiện đại đúng ý bạn.\n* Hiệu năng mạnh mẽ với chip Apple A16 Bionic và thiết kế màn hình Dynamic Island thời thượng.\n\n**Phụ kiện tương thích gợi ý thêm:** \n* Củ sạc nhanh Apple USB-C 20W\n* Kính cường lực iPhone 15\n\nBạn có muốn chốt đơn chiếc iPhone 15 này không ạ?"
+    },
+    {
+      "id": "QA-57",
+      "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+      "cau_hoi": "iPhone SE 3 128GB hiện giá bao nhiêu, máy này dùng chip gì?",
+      "expected_ids": [
+        "ipse3-128"
+      ],
+      "retrieved_top3_ids": [
+        "ipse3-128",
+        "ipse3-64",
+        "ip16-128"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.88,
+      "success": true,
+      "answer": "Chào bạn, iPhone SE 3 (2022) 128GB chính hãng hiện có giá **10.990.000 VNĐ**. \n\nMáy sở hữu thiết kế nhỏ gọn với nút Home Touch ID quen thuộc và được trang bị con chip **Apple A15 Bionic (5nm)** vô cùng mạnh mẽ trong tầm giá, kết hợp camera đơn 12MP hỗ trợ quay video 4K sắc nét. \n\nĐể tối ưu trải nghiệm, mình gợi ý bạn nên trang bị thêm **Củ sạc nhanh Apple USB-C 20W** và **Kính cường lực iPhone SE 3** tương thích nhé!"
+    },
+    {
+      "id": "QA-58",
+      "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+      "cau_hoi": "Mình muốn mua máy phụ để nghe gọi, lướt mạng mượt mà nhiều năm, giá khoảng 10–11.5 triệu thì chọn SE 3 128GB hay iPhone 12 128GB?",
+      "expected_ids": [
+        "ipse3-128",
+        "ip12-128"
+      ],
+      "retrieved_top3_ids": [
+        "ipse3-128",
+        "ip12-128",
+        "ipse3-64"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.9,
+      "success": true,
+      "answer": "Chào bạn, với tầm giá 10–11.5 triệu và nhu cầu tìm máy phụ nghe gọi, mượt mà lâu dài với dung lượng rộng rãi 128GB, bạn có hai lựa chọn rất phù hợp từ kho hàng:\n\n1. **iPhone SE 3 (2022) 128GB** – Giá: **10.990.000 VNĐ**\n   * *Điểm mạnh:* Sở hữu con chip **Apple A15 Bionic** cực kỳ mạnh mẽ, dùng mượt mà nhiều năm, thiết kế nhỏ gọn quen thuộc với nút Home Touch ID tiện lợi.\n   * *Phụ kiện gợi ý:* Củ sạc nhanh Apple USB-C 20W và Kính cường lực iPhone SE 3.\n\n2. **iPhone 12 128GB** – Giá: **11.490.000 VNĐ**\n   * *Điểm mạnh:* Màn hình lớn 6.1 inch Super Retina XDR OLED sắc nét, thiết kế hiện đại, camera kép chụp ảnh đẹp và hỗ trợ sạc MagSafe 15W.\n   * *Phụ kiện gợi ý:* Củ sạc nhanh Apple USB-C 20W và Ốp lưng trong suốt MagSafe iPhone 12.\n\n**Tư vấn:** Nếu bạn thích sự nhỏ gọn, quen thuộc và chip đời mới hơn thì chọn **iPhone SE 3 128GB**. Nếu bạn thích màn hình lớn, hiển thị đẹp và hiện đại hơn thì **iPhone 12 128GB** là lựa chọn tuyệt vời! Bạn ưng mẫu nào cứ báo mình nhé."
+    },
+    {
+      "id": "QA-59",
+      "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+      "cau_hoi": "Báo giá giúp mình iPhone 14 128GB và cho biết máy có những màu nào.",
+      "expected_ids": [
+        "ip14-128"
+      ],
+      "retrieved_top3_ids": [
+        "ip14-128",
+        "ip14pro-128",
+        "ip12-128"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 0.88,
+      "success": true,
+      "answer": "Chào bạn, iPhone 14 128GB chính hãng hiện có giá **15.790.000 VNĐ**. \n\nMáy sở hữu màn hình 6.1 inch sắc nét, chip A15 Bionic mạnh mẽ cùng hệ thống camera kép 12MP hỗ trợ chụp thiếu sáng cực tốt với Photonic Engine. \n\nĐể sử dụng trọn vẹn và bảo vệ máy tốt nhất, mình gợi ý bạn nên trang bị thêm **Củ sạc nhanh Apple USB-C 20W** và **Ốp lưng Silicon MagSafe iPhone 14**. Bạn có cần mình tư vấn thêm gì không ạ?"
+    },
+    {
+      "id": "QA-60",
+      "nhom_nhu_cau": "Phân khúc giá tiết kiệm / Phổ thông",
+      "cau_hoi": "Tầm giá 19 đến 22.5 triệu nên mua iPhone 15 128GB hay cố lên iPhone 15 256GB?",
+      "expected_ids": [
+        "ip15-128",
+        "ip15-256"
+      ],
+      "retrieved_top3_ids": [
+        "ip15-256",
+        "ip15-128",
+        "ip14-256"
+      ],
+      "precision_at_3": 100.0,
+      "faithful": true,
+      "faithfulness_note": "Trung thực 100% với dữ liệu gốc",
+      "latency_sec": 1.08,
+      "success": true,
+      "answer": "Chào bạn, với tầm giá từ 19 đến 22,5 triệu đồng, bạn hoàn toàn có thể lựa chọn một trong hai phiên bản rất đáng tiền sau đây:\n\n1. **iPhone 15 128GB** có giá **19.490.000 VNĐ**. Máy sở hữu màn hình Dynamic Island sắc nét, chip A16 Bionic mạnh mẽ và camera chính 48MP chụp ảnh cực kỳ sắc nét.\n2. **iPhone 15 256GB** có giá **22.490.000 VNĐ**. Phiên bản này giữ nguyên toàn bộ các điểm mạnh của dòng iPhone 15 nhưng mang lại không gian lưu trữ rộng rãi gấp đôi, rất phù hợp nếu bạn có nhu cầu quay phim chụp ảnh nhiều hoặc lưu trữ dữ liệu lớn lâu dài.\n\n**Lời khuyên:** Nếu bạn có nhu cầu lưu trữ cao, việc cố thêm một chút để lên bản 256GB là rất xứng đáng.\n\nĐể bảo vệ và tối ưu trải nghiệm, bạn nên cân nhắc trang bị thêm **Củ sạc nhanh Apple USB-C 20W** và **Ốp lưng MagSafe** chính hãng nhé!"
+    }
+  ]
+}
