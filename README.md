@@ -2,9 +2,7 @@
 
 Trợ lý hội thoại thông minh tư vấn chọn mua **iPhone chính hãng tại Việt Nam**, thực hiện bởi **Nhóm 11 – Lớp 75DCTT23**. Hệ thống áp dụng kiến trúc **Hybrid RAG (Retrieval-Augmented Generation)** giúp tư vấn đúng ngân sách, sát nhu cầu sử dụng, hạn chế bịa đặt giá/thông số và tự động gợi ý phụ kiện tương thích mua kèm (tùy chọn).
 
-> **Link Demo trực tuyến:** *(Dán đường link `https://....streamlit.app` của nhóm vào đây sau khi deploy)*
-
----
+> **Link Demo trực tuyến: https://iphone-rag-chatbot-nhom11.streamlit.app/
 
 ## ✨ Tính năng chính
 
